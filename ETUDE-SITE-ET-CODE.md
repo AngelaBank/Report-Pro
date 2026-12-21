@@ -103,3 +103,22 @@ Pour chaque cible étudiée : fiche d'empreintes remplie, captures datées,
 registraire/hébergeur/plateforme identifiés avec leurs adresses abuse, comptes
 liés listés, niveau de preuve, et la liste exacte des canaux à utiliser. C'est
 cette fiche qui alimente le signalement et le registre.
+
+## Liste de vérification du code source (décidée le 2026-12-21)
+
+Pour chaque page d'accueil étudiée, relever dans le code public :
+
+1. Identifiants de suivi : Analytics, GTM, pixel Meta, TikTok, Hotjar et autres.
+2. Balises de vérification : Google, Bing, Facebook, Pinterest.
+3. Commentaires et générateur : thème, outil de génération, nom d'auteur.
+4. Source maps et fichiers publics notables.
+5. Empreinte du favicon.
+6. Certificat TLS : autorité, noms couverts (SAN), sous-domaines publics.
+7. Enregistrements DNS publics : vérifications, service de courriel, hébergeur.
+8. Archive du HTML datée dans PREUVES/, inscrite à PREUVES/INDEX.md.
+9. Croisement entre cibles dans EMPREINTES.md : même identifiant = même réseau
+   probable, à présenter comme indice, pas comme preuve définitive.
+
+Limite inchangée : un secret trouvé dans du code public ne s'utilise jamais et
+ne se recopie pas; on consigne seulement le fichier et la date, et on le
+signale à la plateforme.
