@@ -71,7 +71,8 @@ l'avoir demandé à l'utilisateur (ex. ScamAdviser, bloqué 0/6 le 2026-12-20).
 ## 4. Alias et adresse de contact (décidé le 2026-12-21)
 
 Les signalements se font sous l'**alias Claude Grenier** avec la **seule
-adresse kiwikawi@muse.ai**. Le vrai nom de l'utilisateur et son adresse
+adresse kiwikawi@muse.ai**, utilisés quand le formulaire demande un nom ou
+une adresse de contact. Le vrai nom de l'utilisateur et son adresse
 personnelle ne paraissent jamais dans un signalement, même dans les champs
 « reporter ». (Avant le 2026-12-21, une deuxième adresse était aussi utilisée;
 les envois déjà faits restent consignés tels quels au registre.)
