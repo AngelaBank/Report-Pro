@@ -26,6 +26,9 @@ ses propres sites.
   de mot de passe, aucun contact avec les vendeurs, aucune commande test.
   Un secret trouvé dans du code public ne s'utilise jamais et ne se recopie pas.
 - Ne jamais inventer un montant, une date, un portefeuille ou une perte.
+  Ce répertoire sert aussi aux vraies victimes : une victime décrit sa propre
+  perte réelle avec ses preuves; un témoin signale en témoin. Toujours la
+  vérité sur son propre statut.
 - Signalements en anglais, formulations différentes selon l'adresse utilisée
   (kaliwinki09@gmail.com et kiwikawi@muse.ai quand le canal le permet).
 - Après chaque envoi, mettre à jour le registre : cible, canal, adresse, date,
