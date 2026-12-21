@@ -13,4 +13,6 @@ Règles de nommage, descriptives pour retrouver vite :
 Pour chaque preuve : barre d'adresse visible dans la capture, date dans le nom
 de fichier, et lien d'archive Wayback consigné dans la fiche de la cible.
 Ne jamais y mettre de secret, de mot de passe ou d'information personnelle non
-publique.
+publique. Ce répertoire est public : avant de déposer une capture, vérifier
+qu'elle ne montre aucun pseudo, courriel, numéro ou information personnelle;
+recadrer ou masquer sinon.
