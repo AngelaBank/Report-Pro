@@ -5,8 +5,8 @@ Textes prêts à copier-coller pour lancer un agent sur Report Pro. Changer les
 
 ## 1. Démarrage — à donner à tout nouvel agent
 
-> Tu travailles sur le projet Report Pro, dans le répertoire GitHub privé
-> AngelaBank/Report-Pro. Commence par lire AGENTS.md, puis
+> Tu travailles sur le projet Report Pro, dans le répertoire GitHub public
+> AngelaBank/Report-Pro (https://github.com/AngelaBank/Report-Pro). Commence par lire AGENTS.md, puis
 > NOS-SITES-A-NE-JAMAIS-SIGNALER.md : c'est la règle numéro 1, on ne signale
 > jamais nos propres sites, ni une page qui nous recommande ou qui renvoie vers
 > notre Discord, notre Telegram @propbillsofficial1 ou notre WhatsApp
