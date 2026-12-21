@@ -56,3 +56,4 @@ ses propres sites.
   changement.
 - Chaque entrée d'inventaire porte un lien cliquable. États à ne jamais
   confondre : préparé ≠ envoyé ≠ accepté ≠ classé/bloqué ≠ fermé.
+- Toujours montrer à l'utilisateur les numéros de suivi et références de chaque signalement (Centre antifraude du Canada, billets de registraire, cas de fournisseurs), dans le bilan et dans le registre.
