@@ -46,6 +46,12 @@ obligatoire par courriel à kiwikawi@muse.ai, objet `[Report Pro] Rapport`.
 - linktr.ee/PROPCANADA.com : pas son compte, mais promeut propcanada.com,
   laisser tranquille.
 
+## Règle permanente pour les prochains agents
+
+- Pour chaque cible, signaler aussi ses WhatsApp, Telegram, Instagram,
+  Facebook, TikTok, Discord et pages de liens publiés, après approbation des
+  numéros et comptes exacts par l'utilisateur. Voir PLAN-ACTION.md.
+
 ## Récurrent
 
 - Lundi matin : rapport relances dues + surveillance des domaines fermés
