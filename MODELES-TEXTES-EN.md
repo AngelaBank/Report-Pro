@@ -108,3 +108,38 @@ Chaque canal bloque pour une raison différente; le texte doit parler sa langue 
   témoin, toujours la vérité sur son propre statut.
 - **Relance** : citer la référence du premier envoi, apporter une preuve
   nouvelle ou un angle différent, rester court. Voir RELANCES.md pour les délais.
+
+## Modèle WhatsApp (formulaire officiel whatsapp.com/contact)
+
+WhatsApp ne répond plus aux courriels; utiliser le formulaire officiel. Le
+numéro de contact de l'expéditeur approuvé par l'utilisateur est son numéro de
+boutique, comme coordonnée seulement, jamais comme cible. Un signalement par
+numéro approuvé, aucun message au vendeur.
+
+> I am reporting the WhatsApp number +1 XXX XXX-XXXX for fraud. It is published
+> on [site], which sells counterfeit Canadian banknotes ("[promesse exacte]")
+> and takes payment by [crypto / e-transfer / PayPal Friends & Family], with no
+> buyer protection and no delivery recourse. Buyers in Canada report paying and
+> receiving nothing, then being blocked. Please review and ban this number
+> under WhatsApp's terms on fraud and illegal goods. — Claude Grenier
+
+## Modèle Telegram (abuse@telegram.org et dans l'application)
+
+Texte approuvé par l'utilisateur le 2026-12-21, à adapter par compte, un
+compte à la fois, texte exact montré à l'utilisateur avant envoi :
+
+> Subject: Fraud report — Telegram account @[compte]
+>
+> Hello,
+>
+> I am reporting the Telegram account @[compte] (https://t.me/[compte]) for fraud.
+>
+> This account is used to sell counterfeit Canadian banknotes and to take
+> payment by cryptocurrency and e-transfer, with no buyer protection and no
+> delivery recourse. Buyers in Canada report paying and receiving nothing, then
+> being blocked.
+>
+> Please review and remove this account under Telegram's terms on fraud and
+> illegal goods.
+>
+> Claude Grenier
