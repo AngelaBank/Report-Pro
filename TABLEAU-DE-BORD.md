@@ -50,6 +50,27 @@ le même dénominateur d'une mise à jour à l'autre.
 5. Relances des cibles toujours en ligne après leur délai de révision, avec
    preuve nouvelle.
 
+
+## Vue visuelle (2026-12-21)
+
+```mermaid
+pie title État des cibles suivies
+    "En ligne à signaler" : 38
+    "Fermées" : 7
+    "Bannies" : 1
+```
+
+```mermaid
+xychart-beta
+    title "Signalements acceptés par canal (rondes récentes)"
+    x-axis ["Google", "Microsoft", "Norton", "FortiGuard", "Centre antifraude", "Registraire", "Plateformes"]
+    y-axis "Acceptés" 0 --> 12
+    bar [9, 6, 9, 9, 9, 5, 4]
+```
+
+Résultats confirmés : 1 site fermé, 1 compte banni, 4 recatégorisations
+FortiGuard, 1 blocage Bitdefender. Détail dans RESULTATS.md.
+
 ## Efficacité par canal (au 2026-12-21)
 
 | Canal | Envoyés | Résultats confirmés | Délai observé | Verdict |
