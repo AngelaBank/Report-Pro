@@ -1,5 +1,9 @@
 # Cibles à signaler — sites, applications, comptes, Discord
 
+> ⛔ **Avant tout :** vérifier que la cible n'est pas dans
+> [NOS-SITES-A-NE-JAMAIS-SIGNALER.md](NOS-SITES-A-NE-JAMAIS-SIGNALER.md) et
+> qu'elle ne promeut pas nos sites. Au moindre doute : STOP et demander.
+
 Inventaire de travail au 2026-12-21, repris des listes approuvées le 2026-12-20.
 Vérifier l'état en direct de chaque cible avant une ronde : un site fermé ne se
 signale pas. Chaque entrée porte un lien cliquable.
