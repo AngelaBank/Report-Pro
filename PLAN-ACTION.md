@@ -150,10 +150,20 @@ Règles d'usage :
 
 ## 7. Priorisation et rôles des agents
 
-Priorité d'une cible = activité réelle × niveau de preuve × danger des promesses
-(usage en banque/magasin, cartes clonées, faux documents en premier) × taille du
-réseau relié par les empreintes. Un clone actif d'un site fermé passe avant un
-site isolé « à vérifier ».
+**Score de priorité sur 100** (décidé le 2026-12-21), inscrit dans la fiche de
+chaque cible et recalculé quand un fait nouveau arrive :
+
+| Critère | Points |
+|---|---|
+| Danger des promesses : usage en banque/magasin/distributeur, cartes clonées, faux documents | 0 à 30 |
+| Activité réelle : site en ligne et vendant, comptes actifs, promotions en cours | 0 à 25 |
+| Niveau de preuve : captures, textes exacts, comptes liés documentés | 0 à 20 |
+| Réseau : empreintes partagées, clone d'un site fermé, comptes reliés | 0 à 15 |
+| Ancienneté et visibilité : domaine récent en pleine croissance, présence sur les plateformes | 0 à 10 |
+
+80 et plus : attaquer tout de suite. 50 à 79 : ronde suivante. Moins de 50 :
+surveiller et compléter les preuves. Un clone actif d'un site fermé passe
+avant un site isolé « à vérifier ».
 
 Rôles, pour que plusieurs agents travaillent sans se marcher dessus :
 
