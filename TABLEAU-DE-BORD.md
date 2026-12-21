@@ -49,3 +49,17 @@ le même dénominateur d'une mise à jour à l'autre.
    5 sites analysés le 2026-12-21.
 5. Relances des cibles toujours en ligne après leur délai de révision, avec
    preuve nouvelle.
+
+## Efficacité par canal (au 2026-12-21)
+
+| Canal | Envoyés | Résultats confirmés | Délai observé | Verdict |
+|---|---|---|---|---|
+| Plateformes (lnk.bio, Linktree, Take App) | plusieurs | 1 bannissement (notesexpressCA), révisions en cours | moins de 24 h pour lnk.bio | Le plus rapide, toujours en premier |
+| FortiGuard | 9+ | 4 recatégorisations | le jour même ou le lendemain | Très efficace pour classer |
+| Bitdefender | 1 | 1 URL bloquée, cas 01216553 | le jour même | Efficace, demande un suivi par courriel |
+| Google Safe Browsing, Microsoft, Norton | 13+ | acceptés, classification en attente | jours | À relancer à 7 jours si non classés |
+| Registraires (Openprovider) | 3+ | en révision, références reçues | jours à semaines | Lent, mais peut fermer le domaine |
+| Centre antifraude du Canada | 6+ | références reçues | dossier, pas de fermeture directe | Pour le dossier officiel |
+| ScamAdviser | 0/6 | bloqué, compte exigé | — | Ne pas créer de compte sans le go de l'utilisateur |
+
+Mettre ce tableau à jour après chaque ronde, à partir du registre.
