@@ -15,8 +15,10 @@ signalements déjà faits et en les optimisant. Chaque envoi est consigné dans
 Pour chaque cible, constituer un dossier court et vérifiable :
 
 - URL exacte cliquable + pages précises (accueil, produit, paiement, contact).
-- État en direct vérifié le jour même : en ligne / fermé / stationné / bloqué aux
-  robots / très nouveau. Un contenu encore indexé par Google ne prouve pas que le
+- État en direct vérifié le jour même, dans les catégories du registre :
+  en ligne et vendant / 410 Gone / 404 (revérifier le lendemain) / domaine
+  stationné / bloqué aux robots / très nouveau. « Fermé » seulement après des
+  contrôles répétés à des dates différentes. Un contenu encore indexé par Google ne prouve pas que le
   site est revenu en ligne.
 - Captures d'écran datées des affirmations problématiques (promesses d'usage en
   banque/magasin/distributeur, « indétectable », paiement crypto seulement,
