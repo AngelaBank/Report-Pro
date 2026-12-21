@@ -99,3 +99,22 @@ avant tout nouvel envoi.
 4. Cibles « dénoncer jusqu'à fermeture » restantes, ronde par ronde approuvée.
 5. Relances des cibles toujours en ligne après leur délai de révision, avec
    preuve nouvelle et référence du premier envoi.
+
+## setvault.ca — ronde du 2026-12-21 (approuvée par l'utilisateur)
+
+- Openprovider/Registrar.eu : 2 envois acceptés, billets 83177407 et 83177411
+  (le premier avec l'ancienne deuxième adresse, avant le changement de règle;
+  le second avec kiwikawi@muse.ai).
+- Google Safe Browsing : 1 envoi accepté, aucune référence.
+- Microsoft : 1 envoi accepté, aucune référence.
+- Norton Safe Web : 1 contestation « Report False Negative » acceptée
+  (site classé « Sécurisé »), examen sous 48 heures ouvrables.
+- FortiGuard : 1 demande de révision acceptée, catégorie suggérée Illegal or
+  Unethical (constaté : Not Rated, Moderate Risk).
+- Centre antifraude du Canada : 1 signalement témoin accepté, référence
+  2026-BJQK-YMGR-T.
+- APWG et abuse@telegram.org : courriels envoyés des deux adresses (avant le
+  changement de règle pour l'adresse personnelle).
+- Instagram @setvault.ca : bloqué, aucune session connectée dans le Chrome.
+- Telegram @CADSetVault dans l'application : bloqué, Telegram Web non connecté.
+- ScamAdviser : bloqué, compte exigé, aucun créé.
