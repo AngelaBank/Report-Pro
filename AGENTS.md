@@ -36,9 +36,12 @@ ses propres sites.
   paraissent jamais dans un signalement.
 - Après chaque envoi, mettre à jour le registre : cible, canal, adresse, date,
   confirmation ou référence, résultat, relance prévue.
-- Un nouveau site trouvé va dans NOUVEAUX-SITES-RECUS.md ou par courriel à
-  kiwikawi@muse.ai, objet `[Report Pro] Nouveau site`. Une idée d'amélioration
-  va dans SUGGESTIONS.md ou par courriel, objet `[Report Pro] Suggestion`.
+- **Tout envoyer au fur et à mesure** (règle de l'utilisateur, 2026-12-21) :
+  suggestions, sites à dénoncer, preuves et indices de fraude, dès qu'ils sont
+  trouvés, sans attendre la fin d'une ronde. Canaux : boutons GitHub du README,
+  courriel à kiwikawi@muse.ai avec l'objet exact `[Report Pro] Suggestion`,
+  `[Report Pro] Nouveau site`, `[Report Pro] Preuve` ou `[Report Pro] Indice`,
+  ou les boîtes SUGGESTIONS.md, NOUVEAUX-SITES-RECUS.md, PREUVES/ et INDICES.md.
 - Toute nouvelle page que nous créons s'ajoute le jour même à
   NOS-SITES-A-NE-JAMAIS-SIGNALER.md.
 - Chaque entrée d'inventaire porte un lien cliquable. États à ne jamais
