@@ -1,9 +1,25 @@
 # Registre des signalements
 
 Ce qui a déjà été fait, pour répéter et optimiser sans renvoyer aveuglément.
-Mettre à jour après chaque envoi : cible, canal, adresse, date, confirmation ou
-référence, résultat, prochaine relance. États distincts : préparé ≠ envoyé ≠
-accepté ≠ classé/bloqué ≠ fermé.
+Mettre à jour après chaque envoi : cible, canal, agent, adresse, date,
+confirmation ou référence, résultat, prochaine relance. États distincts :
+préparé ≠ envoyé ≠ accepté ≠ classé/bloqué ≠ fermé.
+
+## Règle anti-doublon (décidée le 2026-12-21)
+
+Avant chaque ronde, vérifier ici ce qui a déjà été envoyé, à qui, par quel
+agent, avec quel numéro de dossier. Une approbation expirée ou un envoi non
+confirmé se note « non envoyé », jamais « envoyé », et ne se réessaie que sur
+le go de l'utilisateur.
+
+**Plusieurs agents, plusieurs signalements uniques.** Quand plusieurs
+intelligences artificielles signalent la même cible au même canal, ce ne sont
+pas des doublons pour nous : chaque signalement compte comme un signalement
+unique, parce que nous en ferons beaucoup. Le registre sert à savoir qui a
+fait quoi et à coordonner les rondes, pas à empêcher un autre agent de
+signaler. La seule limite : si un destinataire demande explicitement de ne
+plus recevoir de signalements pour une URL, on le consigne ici et on respecte
+sa demande.
 
 ## OfficialProps.ca (avec S) — depuis le 2026-12-14
 
