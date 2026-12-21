@@ -6,8 +6,10 @@
 > **[NOS-SITES-A-NE-JAMAIS-SIGNALER.md](NOS-SITES-A-NE-JAMAIS-SIGNALER.md)** :
 > nos boutiques, nos sites d'avertissement, nos blogs, nos pages publicitaires
 > Linktree/lnk.bio/hoo.be/Beacons, nos comptes et notre GitHub y sont tous
-> listés. Si une page y figure, ou si elle promeut officialprop.ca,
-> canadaprop.com, propcanada.com ou propcanada.ca : **STOP, ne pas signaler.**
+> listés. Si une page y figure, si elle nous recommande, si elle promeut
+> officialprop.ca, canadaprop.com, propcanada.com ou propcanada.ca, ou si elle
+> renvoie vers notre Discord, notre Telegram ou notre WhatsApp : **STOP, ne
+> pas signaler.**
 > Au moindre doute sur le propriétaire : arrêter et demander à l'utilisateur.
 
 Mode d'emploi et registre de signalement des sites, applications, comptes et serveurs
