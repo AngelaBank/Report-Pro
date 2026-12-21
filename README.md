@@ -1,2 +1,45 @@
-# Report-Pro
-Report Pro
+# Report Pro
+
+Mode d'emploi et registre de signalement des sites, applications, comptes et serveurs
+frauduleux que l'utilisateur veut dénoncer. Ce répertoire est privé : il sert de
+référence de travail pour les agents qui font les signalements, pas de page publique.
+
+## À lire dans cet ordre
+
+1. [PLAN-ACTION.md](PLAN-ACTION.md) — la méthode complète, étape par étape.
+2. [CIBLES-A-SIGNALER.md](CIBLES-A-SIGNALER.md) — les sites, applications, comptes
+   Telegram/Facebook/Instagram/TikTok et serveurs Discord à signaler, avec leur statut.
+3. [OU-SIGNALER.md](OU-SIGNALER.md) — tous les endroits où signaler, par type de cible.
+4. [ETUDE-SITE-ET-CODE.md](ETUDE-SITE-ET-CODE.md) — comment étudier un site et son
+   code public pour en sortir le maximum d'informations, relier les réseaux et
+   trouver un éventuel dépôt GitHub public.
+5. [DOSSIER-CIBLE-MODELE.md](DOSSIER-CIBLE-MODELE.md) — fiche d'empreintes à remplir
+   pour chaque cible.
+6. [REGISTRE-SIGNALEMENTS.md](REGISTRE-SIGNALEMENTS.md) — ce qui a déjà été envoyé,
+   accepté, bloqué ou reste à faire. À mettre à jour après chaque envoi.
+7. [MODELES-TEXTES-EN.md](MODELES-TEXTES-EN.md) — modèles de textes de signalement
+   en anglais, à adapter à chaque cible et à chaque canal.
+
+## Règles qui ne changent jamais
+
+- **Ne jamais signaler** les sites fiables de l'utilisateur :
+  [officialprop.ca](https://officialprop.ca/),
+  [canadaprop.com](https://canadaprop.com/),
+  [propcanada.com](https://propcanada.com/),
+  [propcanada.ca](https://propcanada.ca/),
+  ni ses pages publicitaires, comptes sociaux ou publicités qui les promeuvent.
+  En cas de doute sur le propriétaire d'une page : arrêter et demander.
+- Avant de signaler quoi que ce soit de nouveau, montrer à l'utilisateur les pages
+  exactes et obtenir son approbation sur cette liste. Une fois la liste approuvée,
+  exécuter toute la ronde sans redemander à chaque canal.
+- Ne jamais inventer un montant, une date, un portefeuille crypto, un hash de
+  transaction ou une perte personnelle. Si ce n'est pas connu : « unknown » ou
+  l'information approximative fournie par l'utilisateur.
+- Les coordonnées de l'utilisateur vont uniquement dans les champs « signaleur /
+  reporter », jamais dans les champs qui décrivent la partie signalée.
+- Ne pas signaler un site déjà fermé. Vérifier l'état réel avant chaque ronde :
+  fermé, stationné (parked), bloqué aux robots et très nouveau sont quatre états
+  différents.
+- Chaque entrée d'inventaire porte un lien cliquable.
+
+Dernière mise à jour : 2026-12-21.
