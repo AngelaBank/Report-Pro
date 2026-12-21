@@ -46,5 +46,7 @@ ses propres sites.
   une preuve déjà récoltée; réserver la ligne « en cours » avant de capturer.
 - Toute nouvelle page que nous créons s'ajoute le jour même à
   NOS-SITES-A-NE-JAMAIS-SIGNALER.md.
+- À la fin de ton travail, ajouter une ligne dans JOURNAL.md : date, agent,
+  changement.
 - Chaque entrée d'inventaire porte un lien cliquable. États à ne jamais
   confondre : préparé ≠ envoyé ≠ accepté ≠ classé/bloqué ≠ fermé.
