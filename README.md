@@ -38,6 +38,10 @@ référence de travail pour les agents qui font les signalements, pas de page pu
     prêtes à copier-coller pour lancer un agent sur une tâche.
 11. [TABLEAU-DE-BORD.md](TABLEAU-DE-BORD.md) — compteurs : cibles en ligne,
     bloquées, fermées, efficacité des canaux, prochaines actions.
+12. [EMPREINTES.md](EMPREINTES.md) — tableau croisé pour relier les sites entre
+    eux et faire fermer les réseaux.
+13. [PREUVES/](PREUVES/README.md) — captures datées prises avant chaque
+    signalement, nommées par cible et par date.
 
 ## Règles qui ne changent jamais
 
