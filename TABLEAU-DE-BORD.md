@@ -84,3 +84,20 @@ FortiGuard, 1 blocage Bitdefender. Détail dans RESULTATS.md.
 | ScamAdviser | 0/6 | bloqué, compte exigé | — | Ne pas créer de compte sans le go de l'utilisateur |
 
 Mettre ce tableau à jour après chaque ronde, à partir du registre.
+
+## Scores de priorité (grille PLAN-ACTION.md, calculés le 2026-12-21)
+
+Danger des promesses /30, activité réelle /25, niveau de preuve /20,
+réseau /15, ancienneté et visibilité /10. 80+ attaquer tout de suite,
+50-79 ronde suivante, moins de 50 surveiller.
+
+| Cible | Danger | Activité | Preuve | Réseau | Visibilité | Total |
+|---|---|---|---|---|---|---|
+| topcounterfeitlab.com | 30 | 22 | 18 | 12 | 8 | **90** |
+| setvault.ca | 26 | 24 | 19 | 10 | 6 | **85** |
+| canadianpropmoney.org | 27 | 22 | 17 | 11 | 7 | **84** |
+| tigerbills.ca | 28 | 20 | 16 | 9 | 7 | **80** |
+| propcanadianmoney.com | 26 | 20 | 17 | 11 | 5 | **79** |
+
+Ordre d'attaque suivant : topcounterfeitlab.com et tigerbills.ca (pages exactes
+à montrer à l'utilisateur), relances des trois rondes déjà envoyées.
