@@ -25,4 +25,6 @@ reçues, fermetures et blocages confirmés, rien d'autre.
 |---|---|---|---|---|
 | linktr.ee/OfficialProps | Linktree | 2026-12-20 | 2026-12-21 | à vérifier |
 | setvault.ca | APWG, Telegram (courriels) | 2026-12-21 | 2027-01-04 | en attente |
-| setvault.ca | Openprovider, Google, Microsoft, Norton, FortiGuard, Centre antifraude, Instagram | 2026-12-21 | selon canal : 2026-12-23 (plateformes), 2026-12-28 (registraire et sécurité), 2027-01-04 (autorités) | ronde en cours, dates à confirmer au bilan |
+| setvault.ca | Norton (examen 48 h ouvrables) | 2026-12-21 | 2026-12-23 | en attente |
+| setvault.ca | Openprovider billets 83177407, 83177411; Google, Microsoft, FortiGuard | 2026-12-21 | 2026-12-28 | en attente |
+| setvault.ca | Centre antifraude réf. 2026-BJQK-YMGR-T | 2026-12-21 | 2027-01-04 | en attente |
