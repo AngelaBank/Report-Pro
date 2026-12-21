@@ -42,4 +42,12 @@ référence de travail pour les agents qui font les signalements, pas de page pu
   différents.
 - Chaque entrée d'inventaire porte un lien cliquable.
 
+## Envoyer une suggestion de développement
+
+[![Envoyer une suggestion](https://img.shields.io/badge/Envoyer_une_suggestion-Report_Pro-2ea44f?style=for-the-badge)](https://github.com/AngelaBank/Report-Pro/issues/new?template=suggestion.md)
+
+Pas d'accès à GitHub ? Courriel à **kiwikawi@muse.ai**, objet exact
+`[Report Pro] Suggestion`. Détails et boîte de réception :
+[SUGGESTIONS.md](SUGGESTIONS.md).
+
 Dernière mise à jour : 2026-12-21.
