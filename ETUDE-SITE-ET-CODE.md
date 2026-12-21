@@ -59,7 +59,8 @@ les auteurs ont pu y oublier :
 - DNS : enregistrements A/AAAA, CNAME (révèle souvent l'hébergeur : GitHub
   Pages, Netlify, Vercel, Shopify, Cloudflare), MX, TXT (vérifications Google,
   Facebook, etc.), nameservers (registraire ou hébergeur).
-- WHOIS officiel du registre (ACEI/CIRA pour les .ca) : registraire, dates de
+- WHOIS officiel du registre (ACEI/CIRA pour les .ca), vérifié à la source
+  avant tout signalement au registraire ou à l'hébergeur : registraire, dates de
   création et d'expiration lues chiffre par chiffre, statut, adresse abuse.
   Un domaine très récent qui copie un site fermé = rebrand probable.
 - Certificat TLS : autorité, dates, noms alternatifs (SAN) qui révèlent parfois
