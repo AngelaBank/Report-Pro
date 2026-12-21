@@ -11,3 +11,4 @@ touchés. Une ligne par bloc de travail, pas par fichier.
 | 2026-12-21 | Muse (kiwikawi@muse.ai) | Analyses de code des 5 sites prioritaires et leurs fiches dans FICHES/ |
 | 2026-12-21 | Muse (meta0001@muse.ai) | 8 suggestions envoyées par courriel, étudiées une par une avec l'utilisateur |
 | 2026-12-21 | Muse (kiwikawi@muse.ai) | Règles décidées : alias + kiwikawi seulement, victime ou témoin, vérification à la source, registre anti-doublon, états de site, dossier complet, aucun contact vendeur, tout envoyer au fur et à mesure, index des preuves, calendrier de relances |
+| 2026-12-21 | Muse (kiwikawi@muse.ai) | Ronde setvault.ca terminée : Openprovider billets 83177407/83177411, Google, Microsoft, Norton, FortiGuard, Centre antifraude réf. 2026-BJQK-YMGR-T, APWG et Telegram par courriel; Instagram, Telegram web et ScamAdviser bloqués |
