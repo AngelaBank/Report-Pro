@@ -1,0 +1,162 @@
+# Plan d'action de signalement — méthode
+
+Objectif : faire fermer ou bloquer les sites et comptes frauduleux listés dans
+[CIBLES-A-SIGNALER.md](CIBLES-A-SIGNALER.md), en répétant de façon organisée les
+signalements déjà faits, en les optimisant, et en utilisant les deux adresses de
+contact prévues. Chaque envoi est consigné dans
+[REGISTRE-SIGNALEMENTS.md](REGISTRE-SIGNALEMENTS.md).
+
+## 1. Préparer le dossier de la cible (avant tout envoi)
+
+Pour chaque cible, constituer un dossier court et vérifiable :
+
+- URL exacte cliquable + pages précises (accueil, produit, paiement, contact).
+- État en direct vérifié le jour même : en ligne / fermé / stationné / bloqué aux
+  robots / très nouveau. Un contenu encore indexé par Google ne prouve pas que le
+  site est revenu en ligne.
+- Captures d'écran datées des affirmations problématiques (promesses d'usage en
+  banque/magasin/distributeur, « indétectable », paiement crypto seulement,
+  faux avis, usurpation d'un autre site, etc.).
+- Registraire et hébergeur (WHOIS officiel du registre pour les .ca), adresses
+  abuse publiques, plateforme d'hébergement de la boutique ou de la page de liens.
+- Comptes liés : Telegram, Discord, Facebook, Instagram, TikTok, Linktree,
+  lnk.bio, hoo.be, Beacons, Take.app, WhatsApp/Signal publiés par la cible.
+- Catégorie du signalement, une seule par envoi, la plus juste :
+  fraude / non-livraison, contrefaçon destinée à circuler, usurpation d'identité,
+  hameçonnage, vente de faux documents ou de cartes clonées.
+- Niveau de preuve : fort / moyen / à vérifier. Ne jamais présenter une cible
+  « à vérifier » comme une fraude prouvée.
+
+## 2. Approbation de la liste
+
+Montrer à l'utilisateur les pages exactes à signaler et obtenir son approbation
+avant la ronde. Les dispositions sont distinctes et ne se mélangent pas :
+
+- **Signaler tout de suite, ne pas ajouter sur ses sites** ;
+- **Ajouter à dénoncer sur ses sites et poursuivre jusqu'à fermeture** ;
+- **Sauvegarder pour plus tard** ;
+- **Fermé — ne pas signaler**, garder comme exemple marqué fermé ;
+- **En attente** — propriétaire inconnu, ne rien faire avant sa réponse.
+
+## 3. Canaux, dans l'ordre d'impact
+
+Faire les canaux qui peuvent réellement fermer ou bloquer d'abord, puis ceux qui
+classent et avertissent :
+
+1. **Plateforme qui héberge la page ou le compte** : Linktree, lnk.bio, hoo.be,
+   Beacons, Take.app, Shopify/Wix/Netlify/Vercel, Facebook, Instagram, TikTok,
+   Telegram, Discord (voir section 6). C'est le canal qui a fait bannir
+   lnk.bio/notesexpressCA.
+2. **Registraire du domaine** (courriel abuse) et **hébergeur / CDN**.
+3. **Navigateurs et sécurité** : Google Safe Browsing, Microsoft/Bing, Norton,
+   FortiGuard, Bitdefender, ESET, Avast/AVG, Trend Micro, Malwarebytes,
+   Palo Alto, Netcraft, CRDF, VirusTotal, URLVoid.
+4. **Réputation** : ScamAdviser, Scam Detector, WOT.
+5. **Autorités canadiennes** : Centre antifraude du Canada, Bureau de la
+   concurrence; AMF seulement si une plateforme d'investissement/crypto-trading
+   est impliquée; police locale seulement s'il y a une perte personnelle réelle.
+6. **Anti-hameçonnage et paiements** : APWG (reportphishing@apwg.org);
+   BitcoinAbuse seulement si le paiement était en bitcoin; la plateforme de
+   paiement ou de boutique quand elle est identifiable.
+
+Terminer un formulaire avant de passer au suivant. Si un formulaire ne peut pas
+être terminé, consigner le champ ou l'étape exacte qui bloque, ce qu'il faut pour
+reprendre, et où le travail partiel en est. Ne jamais créer un compte sans
+l'avoir demandé à l'utilisateur (ex. ScamAdviser, bloqué 0/6 le 2026-12-20).
+
+## 4. Les deux adresses de contact
+
+Deux adresses sont prévues pour les signalements :
+
+- Adresse Google de l'utilisateur : kaliwinki09@gmail.com
+- Adresse Muse Mail : kiwikawi@muse.ai
+
+Règles d'usage, optimisées pour que les signalements soient traités plutôt que
+rejetés comme doublons :
+
+- Signalements en **anglais**, formulation **différente** d'une adresse à l'autre :
+  chaque texte est adapté au canal et met l'accent sur un angle de preuve
+  différent (ex. un texte sur les promesses d'usage frauduleux, l'autre sur le
+  paiement crypto et l'absence de recours). Jamais un copier-coller identique.
+- Ne jamais prétendre être deux victimes différentes ni inventer deux pertes.
+  Les deux envois décrivent les mêmes faits vérifiables.
+- Si le canal bloque les doublons, n'a pas de champ de contact ou exige un
+  compte : un seul envoi, et le consigner (ex. Microsoft : 1 par cible).
+- Nom du signaleur : Claude Grenier, tel que dirigé par l'utilisateur le
+  2026-12-20. Adresse 45, rue des Flandres, Gatineau, seulement si un formulaire
+  la demande. Vérifier le nom d'affichage de la boîte kiwikawi@muse.ai avant le
+  premier envoi d'une ronde.
+- Relire les étiquettes des champs juste avant d'envoyer : les coordonnées du
+  signaleur uniquement dans les champs « reporter ».
+
+## 5. Répéter et optimiser les signalements déjà faits
+
+- Partir du registre : ne pas renvoyer aveuglément ce qui est déjà accepté.
+  Vérifier d'abord le résultat (classification, bannissement, fermeture).
+- **Relance** quand : la cible est toujours en ligne après le délai de révision
+  annoncé par le canal (souvent 24 h à quelques jours ouvrables), ou quand il y a
+  une preuve nouvelle (nouvelle page, nouveau compte, nouveau domaine miroir).
+  La relance cite la référence ou la date du premier envoi et ajoute la preuve
+  nouvelle; elle ne répète pas le même texte.
+- **Escalade** quand un niveau ne répond pas : plateforme → hébergeur →
+  registraire → autorités. Consigner qui a confirmé quoi; ne jamais attribuer
+  une fermeture à un registraire ou un fournisseur sans sa confirmation.
+- **Optimisation du texte** : URL exacte en premier, catégorie claire, 3 à 5
+  faits vérifiables avec dates, captures jointes quand le canal les accepte,
+  demande précise (« review and remove / block this URL »). Court et factuel bat
+  long et émotif.
+- Vérification hebdomadaire des cibles fermées et recherche de nouveaux
+  compétiteurs : ne rapporter que les nouveautés et les changements, aucun
+  signalement ni publication sans approbation page par page.
+
+## 6. Applications et Discord
+
+- **Telegram** : signalement dans l'application quand c'est possible, courriel
+  individuel à abuse@telegram.org avec preuves, @NoToScam pour l'usurpation.
+  Un compte à la fois, jamais d'envoi groupé. Registre compte par compte.
+- **Discord** : pour chaque serveur ou utilisateur à dénoncer, consigner dans
+  CIBLES-A-SIGNALER.md le nom du serveur, le lien d'invitation, l'identifiant
+  d'utilisateur si visible, le canal et le lien du message, plus des captures
+  datées. Signaler via l'outil de signalement de Discord (message ou utilisateur)
+  et, pour un serveur entier voué à la fraude, via le formulaire Trust & Safety.
+  Ne jamais rejoindre un serveur avec un faux prétexte ni contacter les vendeurs.
+- **Facebook / Instagram / TikTok** : signaler la publication et le compte,
+  catégorie fraude/arnaque; consigner l'URL exacte de chaque publication.
+- **WhatsApp / Signal** : seulement les numéros publiés par la cible elle-même;
+  signaler dans l'application quand le numéro est accessible, sinon le consigner
+  comme preuve dans les autres signalements.
+
+## 7. Priorisation et rôles des agents
+
+Priorité d'une cible = activité réelle × niveau de preuve × danger des promesses
+(usage en banque/magasin, cartes clonées, faux documents en premier) × taille du
+réseau relié par les empreintes. Un clone actif d'un site fermé passe avant un
+site isolé « à vérifier ».
+
+Rôles, pour que plusieurs agents travaillent sans se marcher dessus :
+
+- **Éclaireur** : trouve de nouvelles cibles, vérifie l'état en direct, remplit
+  la fiche d'empreintes.
+- **Analyste code** : étude du code public et de l'infrastructure, recherche du
+  GitHub public, croisement des empreintes entre cibles.
+- **Signaleur** : après approbation de la liste, envoie les signalements dans
+  l'ordre des canaux et consigne chaque confirmation.
+- **Vérificateur** : revérifie les résultats (classification, bannissement,
+  fermeture), prépare les relances avec preuve nouvelle, tient les compteurs :
+  cibles en ligne / bloquées / fermées, délai moyen de fermeture, canal le plus
+  efficace. Ces compteurs disent où mettre l'effort la ronde suivante.
+
+Un agent qui prend une cible l'écrit dans le registre avant de commencer, pour
+éviter les doublons entre agents.
+
+## 8. Registre et définition de « fait »
+
+Après chaque envoi, mettre à jour REGISTRE-SIGNALEMENTS.md : cible, canal,
+adresse utilisée, date, confirmation ou référence, résultat, prochaine relance.
+États à ne jamais confondre : préparé ≠ envoyé ≠ accepté ≠ classé/bloqué ≠ fermé.
+Un ticket de support fermé n'est pas une URL bloquée, et une URL bloquée n'est
+pas un site fermé.
+
+Une ronde est terminée quand chaque canal prévu est soit envoyé avec
+confirmation, soit consigné comme bloqué avec la raison exacte et ce qui le
+débloquerait.
