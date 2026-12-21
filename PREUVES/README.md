@@ -1,5 +1,11 @@
 # Preuves
 
+**D'abord, consulter [INDEX.md](INDEX.md)** : le tableau qui répertorie les
+preuves récoltées, manquantes et uniques, pour ne pas capturer les mêmes
+preuves plusieurs fois avec des agents différents. Avant de capturer, vérifier
+l'index; si la preuve est absente, y écrire une ligne « en cours » avec son
+nom d'agent, puis compléter après capture.
+
 Captures et archives prises **avant** chaque signalement, au cas où la page
 disparaît après. Un sous-dossier par cible, nommé par le domaine ou le compte :
 
