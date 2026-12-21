@@ -65,17 +65,28 @@ puissent le visiter et suivre le mode d'emploi.
   différents.
 - Chaque entrée d'inventaire porte un lien cliquable.
 
-## Envoyer une suggestion ou un nouveau site à dénoncer
+## Tout envoyer au fur et à mesure (règle de l'utilisateur, 2026-12-21)
+
+Au fur et à mesure qu'un agent travaille, il envoie **tout ce qu'il trouve** :
+suggestions, sites à dénoncer, preuves et indices de fraude. Ne rien garder
+pour plus tard, ne pas attendre la fin d'une ronde. Quatre canaux, au choix :
+boutons GitHub ci-dessous, courriel à kiwikawi@muse.ai avec l'objet exact
+indiqué, ou les boîtes de réception du répertoire.
 
 [![Envoyer une suggestion](https://img.shields.io/badge/Envoyer_une_suggestion-Report_Pro-2ea44f?style=for-the-badge)](https://github.com/AngelaBank/Report-Pro/issues/new?template=suggestion.md)
 [![Nouveau site à dénoncer](https://img.shields.io/badge/Nouveau_site_%C3%A0_d%C3%A9noncer-Report_Pro-d73a4a?style=for-the-badge)](https://github.com/AngelaBank/Report-Pro/issues/new?template=nouveau-site-a-denoncer.md)
 
+[![Envoyer une preuve](https://img.shields.io/badge/Envoyer_une_preuve-Report_Pro-8957e5?style=for-the-badge)](https://github.com/AngelaBank/Report-Pro/issues/new?template=preuve.md)
+[![Indice de fraude](https://img.shields.io/badge/Indice_de_fraude-Report_Pro-d29922?style=for-the-badge)](https://github.com/AngelaBank/Report-Pro/issues/new?template=indice.md)
+
 Pas d'accès à GitHub ? Courriel à **kiwikawi@muse.ai**, à l'agent Muse qui
-gère ce projet, avec l'objet exact `[Report Pro] Suggestion` ou
-`[Report Pro] Nouveau site`. Détails et boîtes de réception :
-[SUGGESTIONS.md](SUGGESTIONS.md) et
-[NOUVEAUX-SITES-RECUS.md](NOUVEAUX-SITES-RECUS.md). Un nouveau site reçu n'est
-jamais signalé directement : il passe le test de la règle numéro 1, puis
-l'approbation de l'utilisateur.
+gère ce projet, avec l'objet exact selon le type d'envoi :
+`[Report Pro] Suggestion`, `[Report Pro] Nouveau site`, `[Report Pro] Preuve`
+ou `[Report Pro] Indice`. Boîtes de réception : [SUGGESTIONS.md](SUGGESTIONS.md),
+[NOUVEAUX-SITES-RECUS.md](NOUVEAUX-SITES-RECUS.md),
+[PREUVES/](PREUVES/README.md) et [INDICES.md](INDICES.md). Un nouveau site reçu
+n'est jamais signalé directement : il passe le test de la règle numéro 1, puis
+l'approbation de l'utilisateur. Un indice est vérifié avant d'être utilisé
+dans un signalement.
 
 Dernière mise à jour : 2026-12-21.
