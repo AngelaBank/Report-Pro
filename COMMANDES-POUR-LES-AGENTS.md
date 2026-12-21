@@ -42,8 +42,7 @@ Textes prêts à copier-coller pour lancer un agent sur Report Pro. Changer les
 > Voici la liste approuvée à signaler : [URLs exactes]. Suis PLAN-ACTION.md et
 > OU-SIGNALER.md : plateforme et registraire d'abord, puis Google, Microsoft,
 > Norton, FortiGuard, Centre antifraude et APWG. Textes en anglais depuis
-> MODELES-TEXTES-EN.md, formulations différentes pour kaliwinki09@gmail.com et
-> kiwikawi@muse.ai quand le canal le permet. Termine chaque formulaire avant
+> MODELES-TEXTES-EN.md, alias Claude Grenier, seule adresse kiwikawi@muse.ai quand le canal le permet. Termine chaque formulaire avant
 > le suivant, consigne chaque confirmation dans le registre, et rapporte-moi le
 > bilan : envoyés, acceptés, bloqués et pourquoi.
 
