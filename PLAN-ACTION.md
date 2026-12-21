@@ -7,8 +7,7 @@
 
 Objectif : faire fermer ou bloquer les sites et comptes frauduleux listés dans
 [CIBLES-A-SIGNALER.md](CIBLES-A-SIGNALER.md), en répétant de façon organisée les
-signalements déjà faits, en les optimisant, et en utilisant les deux adresses de
-contact prévues. Chaque envoi est consigné dans
+signalements déjà faits et en les optimisant. Chaque envoi est consigné dans
 [REGISTRE-SIGNALEMENTS.md](REGISTRE-SIGNALEMENTS.md).
 
 ## 1. Préparer le dossier de la cible (avant tout envoi)
@@ -69,20 +68,20 @@ Terminer un formulaire avant de passer au suivant. Si un formulaire ne peut pas
 reprendre, et où le travail partiel en est. Ne jamais créer un compte sans
 l'avoir demandé à l'utilisateur (ex. ScamAdviser, bloqué 0/6 le 2026-12-20).
 
-## 4. Les deux adresses de contact
+## 4. Alias et adresse de contact (décidé le 2026-12-21)
 
-Deux adresses sont prévues pour les signalements :
+Les signalements se font sous l'**alias Claude Grenier** avec la **seule
+adresse kiwikawi@muse.ai**. Le vrai nom de l'utilisateur et son adresse
+personnelle ne paraissent jamais dans un signalement, même dans les champs
+« reporter ». (Avant le 2026-12-21, une deuxième adresse était aussi utilisée;
+les envois déjà faits restent consignés tels quels au registre.)
 
-- Adresse Google de l'utilisateur : kaliwinki09@gmail.com
-- Adresse Muse Mail : kiwikawi@muse.ai
+Règles d'usage :
 
-Règles d'usage, optimisées pour que les signalements soient traités plutôt que
-rejetés comme doublons :
-
-- Signalements en **anglais**, formulation **différente** d'une adresse à l'autre :
-  chaque texte est adapté au canal et met l'accent sur un angle de preuve
-  différent (ex. un texte sur les promesses d'usage frauduleux, l'autre sur le
-  paiement crypto et l'absence de recours). Jamais un copier-coller identique.
+- Signalements en **anglais**, texte adapté à chaque canal et à son angle de
+  preuve (promesses d'usage frauduleux, paiement crypto et absence de recours,
+  clone d'un site fermé...). Une relance reprend un angle différent du premier
+  envoi, jamais un copier-coller identique.
 - **Victime ou témoin, toujours la vérité.** Ce répertoire sert aussi aux
   vraies victimes : une victime décrit sa propre perte réelle, avec ses
   preuves (montant, date, captures de paiement vérifiées). Un témoin signale
@@ -90,8 +89,8 @@ rejetés comme doublons :
   n'invente jamais un achat, une perte ou une non-livraison, et les deux
   envois d'une même ronde décrivent les mêmes faits — jamais deux pertes
   différentes.
-- Si le canal bloque les doublons, n'a pas de champ de contact ou exige un
-  compte : un seul envoi, et le consigner (ex. Microsoft : 1 par cible).
+- Un seul envoi par canal et par cible. Si le canal exige un compte, ne pas
+  en créer un sans l'avoir demandé à l'utilisateur; consigner le blocage.
 - Nom du signaleur : Claude Grenier, tel que dirigé par l'utilisateur le
   2026-12-20. Adresse 45, rue des Flandres, Gatineau, seulement si un formulaire
   la demande. Vérifier le nom d'affichage de la boîte kiwikawi@muse.ai avant le
