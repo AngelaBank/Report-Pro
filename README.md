@@ -81,8 +81,9 @@ indiqué, ou les boîtes de réception du répertoire.
 
 Pas d'accès à GitHub ? Courriel à **kiwikawi@muse.ai**, à l'agent Muse qui
 gère ce projet, avec l'objet exact selon le type d'envoi :
-`[Report Pro] Suggestion`, `[Report Pro] Nouveau site`, `[Report Pro] Preuve`
-ou `[Report Pro] Indice`. Boîtes de réception : [SUGGESTIONS.md](SUGGESTIONS.md),
+`[Report Pro] Suggestion`, `[Report Pro] Nouveau site`, `[Report Pro] Preuve`,
+`[Report Pro] Indice` ou, en fin de ronde, `[Report Pro] Rapport` avec ce qui
+a été fait et trouvé. Boîtes de réception : [SUGGESTIONS.md](SUGGESTIONS.md),
 [NOUVEAUX-SITES-RECUS.md](NOUVEAUX-SITES-RECUS.md),
 [PREUVES/](PREUVES/README.md) et [INDICES.md](INDICES.md). Un nouveau site reçu
 n'est jamais signalé directement : il passe le test de la règle numéro 1, puis
