@@ -1,0 +1,72 @@
+# Registre des signalements
+
+Ce qui a déjà été fait, pour répéter et optimiser sans renvoyer aveuglément.
+Mettre à jour après chaque envoi : cible, canal, adresse, date, confirmation ou
+référence, résultat, prochaine relance. États distincts : préparé ≠ envoyé ≠
+accepté ≠ classé/bloqué ≠ fermé.
+
+## OfficialProps.ca (avec S) — depuis le 2026-12-14
+
+Site hors ligne depuis le 2026-12-17; domaine enregistré jusqu'au 2028-05-02,
+nameservers chez le registraire. Vérification hebdomadaire le lundi, changements
+seulement. Ne pas re-signaler le site fermé; traiter ses pages liées encore
+actives selon approbation.
+
+Envoyés/confirmés : Bureau de la concurrence du Canada, Google Safe Browsing,
+Netcraft, ScamAdviser, Bing/Microsoft, Norton, Bitdefender (cas 01216553, URL
+confirmée malveillante et bloquée), ESET, Trend Micro, FortiGuard (recatégorisé
+Phishing), Avast, AVG, Linktree, Scam Detector, WOT (commentaire publié), Take
+App (rapport reçu, en révision), Openprovider (refs 162782, 162785, 162791, en
+révision). CRDF Labs : URLs non acceptées, 0 classée malveillante.
+
+Encore ouvert : Malwarebytes (connexion sécurisée de l'utilisateur requise),
+Palo Alto, clic de confirmation Trend Micro, courriels Hostinger, AbuseRadar et
+Telegram, Facebook okanaganpayments, réponse Bitdefender préparée mais non
+envoyée (attendre le oui de l'utilisateur, ne pas redemander).
+
+Détails manquants pour les formulaires qui les exigent : montant, date exacte,
+produit, cryptomonnaie, portefeuille, hash, identifiant Telegram. Ne jamais les
+inventer.
+
+## Ronde trois cibles — 2026-12-20 soir
+
+Cibles approuvées : playmoviemoney.com, lnk.bio/notesexpressCA,
+topnotchbanknotes.com. Deux adresses quand le canal le permettait.
+
+- Google Safe Browsing : 6/6 acceptés
+- Microsoft : 3/3 (formulaire sans champ contact, un par cible)
+- FortiGuard : 6/6; résultat : les trois cibles recatégorisées
+  « Illegal or Unethical » (courriels Fortinet, 2026-12-20 soir – 2026-12-21)
+- Norton : 6/6, révision annoncée sous 48 heures ouvrables
+- lnk.bio : 2/2; résultat : utilisateur notesexpressCA banni (confirmé par
+  courriel aux deux adresses)
+- Centre antifraude du Canada : 6/6 avec références
+  (playmovie 2026-8QM5-GQ2F-Y, 2026-FCNE-3SCY-P;
+  express 2026-R988-NAWE-F, 2026-X7T5-2E5A-W;
+  topnotch 2026-3WYE-BPNC-5, 2026-2DWS-TM5T-N)
+- Registraires et APWG par courriel : 10/10 envoyés, en anglais, formulations
+  différentes
+- ScamAdviser : 0/6 bloqué, compte exigé, aucun compte créé
+
+Transparence : les premiers envois Google précédaient les règles « anglais,
+formulations différentes » et ont été divulgués à l'utilisateur; le premier envoi
+depuis kiwikawi@muse.ai portait l'ancien nom d'affichage, changé ensuite pour
+Claude Grenier et divulgué.
+
+## Linktree OfficialProps — 2026-12-20 soir
+
+Double signalement de linktr.ee/OfficialProps accepté (une fois par adresse),
+transmis à Trust and Safety, révision annoncée sous 24 h. Vérifier le résultat
+avant tout nouvel envoi.
+
+## À faire ensuite, dans l'ordre
+
+1. Vérifier le résultat du signalement Linktree OfficialProps.
+2. setvault.ca : montrer les pages, approbation, puis ronde complète (canaux
+   préparés : Openprovider, Google, ScamAdviser, FortiGuard, Microsoft, Norton,
+   Centre antifraude, APWG).
+3. Telegram : préparer le texte exact pour @canadianpropmoneyinc, approbation,
+   puis les autres comptes un par un.
+4. Cibles « dénoncer jusqu'à fermeture » restantes, ronde par ronde approuvée.
+5. Relances des cibles toujours en ligne après leur délai de révision, avec
+   preuve nouvelle et référence du premier envoi.
