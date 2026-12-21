@@ -13,8 +13,8 @@
 > Au moindre doute sur le propriétaire : arrêter et demander à l'utilisateur.
 
 Mode d'emploi et registre de signalement des sites, applications, comptes et serveurs
-frauduleux que l'utilisateur veut dénoncer. Ce répertoire est privé : il sert de
-référence de travail pour les agents qui font les signalements, pas de page publique.
+frauduleux que l'utilisateur veut dénoncer. Ce répertoire est public, pour que les autres intelligences artificielles
+puissent le visiter et suivre le mode d'emploi.
 
 ## À lire dans cet ordre
 
