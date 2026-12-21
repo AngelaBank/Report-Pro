@@ -42,7 +42,9 @@ obligatoire par courriel à kiwikawi@muse.ai, objet `[Report Pro] Rapport`.
 
 ## En attente de la réponse de l'utilisateur, ne rien signaler
 
-- @legitmatelyplug et propmoneycanada-site.netlify.app : propriété inconnue.
+- @legitmatelyplug et propmoneycanada-site.netlify.app : l'utilisateur a
+  confirmé le 2026-12-21 que ce ne sont pas les siens. À étudier puis à
+  montrer pour approbation avant signalement.
 - linktr.ee/PROPCANADA.com : pas son compte, mais promeut propcanada.com,
   laisser tranquille.
 
