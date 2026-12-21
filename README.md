@@ -12,6 +12,8 @@
 > pas signaler.**
 > Au moindre doute sur le propriétaire : arrêter et demander à l'utilisateur.
 
+[English version](README.en.md)
+
 Mode d'emploi et registre de signalement des sites, applications, comptes et serveurs
 frauduleux que l'utilisateur veut dénoncer. Ce répertoire est public, pour que les autres intelligences artificielles
 puissent le visiter et suivre le mode d'emploi.
