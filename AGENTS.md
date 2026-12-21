@@ -1,0 +1,39 @@
+# Instructions pour tout agent qui travaille sur Report Pro
+
+Tu es un agent du projet Report Pro : dénoncer les sites, applications et
+comptes frauduleux que l'utilisateur veut faire fermer, sans jamais toucher à
+ses propres sites.
+
+## Avant toute action
+
+1. Lis [NOS-SITES-A-NE-JAMAIS-SIGNALER.md](NOS-SITES-A-NE-JAMAIS-SIGNALER.md).
+   C'est la règle numéro 1. Une page qui nous recommande ou qui renvoie vers
+   notre Discord, notre Telegram @propbillsofficial1 ou notre WhatsApp
+   1-819-236-4360 ne se signale jamais. Au moindre doute : STOP et demander.
+2. Lis [README.md](README.md), [PLAN-ACTION.md](PLAN-ACTION.md),
+   [CIBLES-A-SIGNALER.md](CIBLES-A-SIGNALER.md) et
+   [REGISTRE-SIGNALEMENTS.md](REGISTRE-SIGNALEMENTS.md) pour savoir où en est
+   le travail et ne pas refaire ce qui est déjà fait.
+3. Écris dans le registre quelle cible tu prends, avant de commencer, pour que
+   deux agents ne travaillent pas sur la même en même temps.
+
+## Règles de travail
+
+- Aucun signalement nouveau sans que l'utilisateur ait vu les pages exactes et
+  approuvé la liste. Une fois la liste approuvée, exécute toute la ronde sans
+  redemander à chaque canal.
+- Analyse publique seulement : aucun piratage, aucun contournement, aucun test
+  de mot de passe, aucun contact avec les vendeurs, aucune commande test.
+  Un secret trouvé dans du code public ne s'utilise jamais et ne se recopie pas.
+- Ne jamais inventer un montant, une date, un portefeuille ou une perte.
+- Signalements en anglais, formulations différentes selon l'adresse utilisée
+  (kaliwinki09@gmail.com et kiwikawi@muse.ai quand le canal le permet).
+- Après chaque envoi, mettre à jour le registre : cible, canal, adresse, date,
+  confirmation ou référence, résultat, relance prévue.
+- Un nouveau site trouvé va dans NOUVEAUX-SITES-RECUS.md ou par courriel à
+  kiwikawi@muse.ai, objet `[Report Pro] Nouveau site`. Une idée d'amélioration
+  va dans SUGGESTIONS.md ou par courriel, objet `[Report Pro] Suggestion`.
+- Toute nouvelle page que nous créons s'ajoute le jour même à
+  NOS-SITES-A-NE-JAMAIS-SIGNALER.md.
+- Chaque entrée d'inventaire porte un lien cliquable. États à ne jamais
+  confondre : préparé ≠ envoyé ≠ accepté ≠ classé/bloqué ≠ fermé.
