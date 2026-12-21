@@ -2,104 +2,133 @@
 
 **Règle numéro 1 de Report Pro, à lire avant toute autre chose.**
 
-Nos sites, blogs, pages publicitaires et comptes ne se signalent jamais, ne se
-dénoncent jamais et ne vont jamais sur une liste noire. Signaler un de nos
-propres sites serait complètement stupide et détruirait le travail du projet.
-
-**Liste codée (décidé le 2026-12-21).** Ce répertoire est public : la liste de
-nos adresses est donc codée pour ne pas relier publiquement nos sites entre
-eux. Chaque entrée est le début (16 caractères) de l'empreinte SHA-256 de
-l'adresse normalisée : minuscules, sans `https://`, sans `www.` sauf entrée
-séparée, sans barre oblique finale. Exemple de vérification :
-`printf %s "exemple.ca" | sha256sum` puis comparer les 16 premiers caractères.
+Tout ce qui est listé dans ce fichier appartient à l'utilisateur ou promeut ses
+sites. **Ne jamais le signaler, le dénoncer, le mettre sur une liste noire ou le
+faire fermer.** Signaler un de nos propres sites serait complètement stupide et
+détruirait le travail du projet.
 
 ## Le test obligatoire avant chaque signalement
 
-1. Calculer l'empreinte de l'adresse ou du compte visé et la chercher dans la
-   liste codée ci-dessous. Présente → **STOP, ne pas signaler.**
-2. La page nous recommande-t-elle, ou promeut-elle / lie-t-elle vers un de nos
-   sites (vérifier les destinations par leurs empreintes) ? → **STOP.**
-3. La page renvoie-t-elle vers notre Discord, notre Telegram ou notre
-   WhatsApp (empreintes dans « Nos comptes et contacts ») ? → **STOP.** C'est
-   le moyen le plus simple de reconnaître nos pages : celles qui nous
-   recommandent et celles qui renvoient vers nos contacts sont à nous ou
-   travaillent pour nous.
-4. La page porte-t-elle un filigrane au nom d'un de nos sites ? → **STOP.**
+Avant de signaler quoi que ce soit, vérifier dans cet ordre :
+
+1. L'adresse ou le compte est-il dans ce fichier ? → **STOP, ne pas signaler.**
+2. La page nous recommande-t-elle, ou promeut-elle / lie-t-elle vers
+   officialprop.ca, canadaprop.com, propcanada.com ou propcanada.ca ?
+   → **STOP, ne pas signaler.**
+3. La page renvoie-t-elle vers **notre Discord, notre Telegram
+   [@propbillsofficial1](https://t.me/propbillsofficial1) ou notre WhatsApp
+   1-819-236-4360** ? → **STOP, ne pas signaler.** C'est le moyen le plus
+   simple de reconnaître nos pages : celles qui nous recommandent et celles qui
+   renvoient vers nos contacts sont à nous ou travaillent pour nous.
+4. La page porte-t-elle un filigrane OFFICIALPROP.CA, CANADAPROP.COM,
+   PROPCANADA.COM ou PROPCANADA.CA ? → **STOP, c'est une de nos pages.**
 5. Le nom ressemble-t-il à un des nôtres sans être exactement un des nôtres ?
-   Vérifier lettre par lettre, surtout un S final qui change tout : un nom
-   presque identique peut être le site frauduleux fermé à dénoncer, ou notre
-   boutique à recommander. Au moindre doute sur une lettre : STOP et demander.
+   Vérifier lettre par lettre, surtout le S final :
+   - **officialprop.ca** (singulier) = notre boutique, à recommander.
+   - **OfficialProps.ca** (pluriel, avec S) = le site frauduleux fermé, à dénoncer.
 6. Propriétaire inconnu ou douteux ? → **STOP et demander à l'utilisateur.**
    Ne jamais deviner.
 
+## Nos boutiques et sites fiables
 
-## Nos boutiques et sites fiables (codé)
+- [officialprop.ca](https://officialprop.ca/) et [www.officialprop.ca](https://www.officialprop.ca/)
+  — la boutique de l'utilisateur, version anglaise et française (/fr/)
+- [canadaprop.com](https://canadaprop.com/)
+- [propcanada.com](https://propcanada.com/)
+- [propcanada.ca](https://propcanada.ca/)
+- [officialprop-ca.pages.dev](https://officialprop-ca.pages.dev/) — copie Cloudflare de la boutique
 
-- `57f4651d05002795`
-- `1ab0f44d37e457e0`
-- `4010863129ff49dc`
-- `370cf8a1034dd2db`
-- `1176e7b01083b653`
-- `f3e86cf2e405375d`
+## Nos sites d'avertissement et de sécurité des acheteurs
 
-## Nos sites d'avertissement et page maîtresse (codé)
+- [angelabank.github.io/OfficialProps.ca](https://angelabank.github.io/OfficialProps.ca/)
+  — avertissement original (le nom du dépôt contient le nom du site frauduleux
+  dénoncé, mais le site est le nôtre)
+- [canadian-prop-warning.pages.dev](https://canadian-prop-warning.pages.dev/) — Canadian Consumer Alert, Cloudflare
+- [angelabank.github.io/canadian-prop-warning](https://angelabank.github.io/canadian-prop-warning/) — même édition, GitHub
+- [propmoney-alert-canada.pages.dev](https://propmoney-alert-canada.pages.dev/) — Prop Money Alert Canada, Cloudflare
+- [angelabank.github.io/propmoney-alert-canada](https://angelabank.github.io/propmoney-alert-canada/) — même édition, GitHub
+- Page maîtresse : [EN](https://angelabank.github.io/OfficialProps.ca/master/en/) ·
+  [FR](https://angelabank.github.io/OfficialProps.ca/master/fr/)
+  (copie Cloudflare prop-money-canada-master.pages.dev en préparation, pas encore confirmée publique)
 
-- `e58815af6b77e43f`
-- `9411fd18f1572a88`
-- `a643bb1ea46362a3`
-- `76e5d55e37a0b28a`
-- `c43edfed45f5bc33`
-- `08d83fbb70a92b1c`
-- `33db54c38e825fcf`
+## Nos blogs
 
-## Nos blogs (codé)
+Chaque blog existe en version Cloudflare et en version GitHub. Les deux sont à nous.
 
-- `26079bd4b16b0c6b`
-- `a106ac6c645ce494`
-- `daefe7ad2921a8c8`
-- `35f6329b2b95ca5a`
-- `44c62f2f49d13adf`
-- `f1f9d8476cdf7e88`
-- `e54e3874fe6fa26b`
-- `35fcaa4e5370bf98`
-- `aece2c48f073a411`
-- `6ef335f588a0028f`
+- Canadian Prop Guide : [Cloudflare](https://canadian-prop-guide.pages.dev/) ·
+  [GitHub](https://angelabank.github.io/canadian-prop-guide/)
+- Prop Money Canada Journal : [Cloudflare](https://prop-money-canada-journal.pages.dev/) ·
+  [GitHub](https://angelabank.github.io/prop-money-canada-journal/)
+- Stage Bills Canada : [Cloudflare](https://stage-bills-canada.pages.dev/) ·
+  [GitHub](https://angelabank.github.io/stage-bills-canada/)
+- Northern Prop Notes : [Cloudflare](https://northern-prop-notes.pages.dev/) ·
+  [GitHub](https://angelabank.github.io/northern-prop-notes/)
+- Maple Prop Review : [Cloudflare](https://maple-prop-review.pages.dev/) ·
+  [GitHub](https://angelabank.github.io/maple-prop-review/)
 
-## Nos pages publicitaires (codé)
+## Nos pages publicitaires (Linktree et du genre)
 
-- `5dfcc54882f635d8`
-- `96892e3ed174934e`
-- `b3ec4d48b3992c34`
-- `33f4c6cc132ca423`
-- `2157e9d2b9692aeb`
-- `5698ac6dd559059b`
-- `6544c37340740de4`
-- `61c291f2c19f8a4a`
-- `f723d1c7d4bec02d`
-- `52d245b9a6ae6212`
-- `ff9cf4bb8825ec4b`
+Linktree, premier compte :
 
-## Nos comptes et contacts (codé)
+- [linktr.ee/officialprop](https://linktr.ee/officialprop)
+- [linktr.ee/officialprop.ca](https://linktr.ee/officialprop.ca)
+- [linktr.ee/canadaprop.com](https://linktr.ee/canadaprop.com)
+- [linktr.ee/propcanada.ca](https://linktr.ee/propcanada.ca)
+- [linktr.ee/officialpropca](https://linktr.ee/officialpropca)
 
-- `c6133f866cfc532c`
-- `7e0f959bd9d25285`
-- `ef758437ebd58e66`
+Linktree, deuxième compte (kiwikawi@muse.ai) :
 
-## Notre GitHub (codé)
+- [linktr.ee/propmoneycanada](https://linktr.ee/propmoneycanada)
+- [linktr.ee/canadianpropbills](https://linktr.ee/canadianpropbills)
+- [linktr.ee/propbills.canada](https://linktr.ee/propbills.canada)
 
-- `ff3091353dc8faf0`
+Autres plateformes :
 
-## Cas particuliers à laisser tranquilles (codé)
+- [lnk.bio/officialprop](https://lnk.bio/officialprop) et ses sous-pages
+  (Canadian Production Guides, Buyer Safety in Canada)
+- [hoo.be/officialprop](https://hoo.be/officialprop)
+- Beacons : compte officialprop créé, page en préparation — à nous, ne pas signaler.
+- Toute nouvelle page publicitaire créée pour nos sites s'ajoute ici le jour même.
 
-- `e838eed827cfad55`
+## Nos comptes et contacts
 
-## Ajouter une nouvelle adresse
+- Telegram : [@propbillsofficial1](https://t.me/propbillsofficial1)
+- WhatsApp de la boutique : 1-819-236-4360
+- Discord : le Discord de la boutique (les commandes y arrivent). Toute page
+  qui renvoie vers notre Discord, notre Telegram ou notre WhatsApp est une de
+  nos pages : ne pas la signaler.
+- Courriel de signalement : kiwikawi@muse.ai (alias Claude Grenier)
 
-Quand nous créons un nouveau site, blog, page publicitaire ou compte : ajouter
-son empreinte ici le jour même, avant toute ronde de signalements. La liste en
-clair est gardée hors de ce répertoire public par l'agent qui gère le projet.
+## Notre GitHub et nos dépôts
 
-Quand un nouveau compétiteur est trouvé : passer le test ci-dessus, l'ajouter
-dans [CIBLES-A-SIGNALER.md](CIBLES-A-SIGNALER.md) avec lien cliquable, montrer
-la page à l'utilisateur et obtenir son approbation avant tout signalement.
+Compte [github.com/AngelaBank](https://github.com/AngelaBank) et tous ses dépôts,
+dont : Report-Pro (ce projet), fourre-tout (privé), officialprop.ca,
+officialprop.ca-test, officialprop.ca-test2, northstep-website-template,
+OfficialProps.ca (site d'avertissement), canadian-prop-warning,
+propmoney-alert-canada, canadian-prop-guide, prop-money-canada-journal,
+stage-bills-canada, northern-prop-notes, maple-prop-review,
+prop-money-safety-canada. Leurs versions GitHub Pages
+(angelabank.github.io/…) sont aussi à nous.
 
+## Cas particuliers — ne pas signaler non plus
+
+- [linktr.ee/PROPCANADA.com](https://linktr.ee/PROPCANADA.com) : ce n'est pas
+  notre compte, mais il promeut propcanada.com. Décision de l'utilisateur : le
+  laisser tranquille, ne pas le signaler, ne pas le dupliquer.
+- Les noms d'utilisateur « canadaprop » et « propcanada » sur Linktree étaient
+  déjà pris par d'autres : ne rien signaler sans vérifier la destination des
+  liens et demander à l'utilisateur.
+
+## Ajouter un nouveau compétiteur à dénoncer
+
+Quand un nouveau site ou compte de compétiteur est trouvé :
+
+1. Passer le test obligatoire ci-dessus. Au moindre doute : demander.
+2. L'ajouter dans [CIBLES-A-SIGNALER.md](CIBLES-A-SIGNALER.md) avec lien
+   cliquable, date de découverte, niveau de preuve et disposition proposée.
+3. Montrer la page à l'utilisateur et obtenir son approbation avant tout
+   signalement.
+4. Remplir sa fiche avec [DOSSIER-CIBLE-MODELE.md](DOSSIER-CIBLE-MODELE.md).
+
+Et quand **nous** créons un nouveau site, blog, page publicitaire ou compte :
+l'ajouter dans ce fichier le jour même, avant toute ronde de signalements.
