@@ -1,23 +1,35 @@
 # Report Pro
 
+> ## ⛔ RÈGLE NUMÉRO 1 — NE JAMAIS SIGNALER NOS PROPRES SITES
+>
+> Avant de signaler quoi que ce soit, lis
+> **[NOS-SITES-A-NE-JAMAIS-SIGNALER.md](NOS-SITES-A-NE-JAMAIS-SIGNALER.md)** :
+> nos boutiques, nos sites d'avertissement, nos blogs, nos pages publicitaires
+> Linktree/lnk.bio/hoo.be/Beacons, nos comptes et notre GitHub y sont tous
+> listés. Si une page y figure, ou si elle promeut officialprop.ca,
+> canadaprop.com, propcanada.com ou propcanada.ca : **STOP, ne pas signaler.**
+> Au moindre doute sur le propriétaire : arrêter et demander à l'utilisateur.
+
 Mode d'emploi et registre de signalement des sites, applications, comptes et serveurs
 frauduleux que l'utilisateur veut dénoncer. Ce répertoire est privé : il sert de
 référence de travail pour les agents qui font les signalements, pas de page publique.
 
 ## À lire dans cet ordre
 
-1. [PLAN-ACTION.md](PLAN-ACTION.md) — la méthode complète, étape par étape.
-2. [CIBLES-A-SIGNALER.md](CIBLES-A-SIGNALER.md) — les sites, applications, comptes
+1. [NOS-SITES-A-NE-JAMAIS-SIGNALER.md](NOS-SITES-A-NE-JAMAIS-SIGNALER.md) — la
+   règle numéro 1 et l'inventaire complet de nos sites et pages.
+2. [PLAN-ACTION.md](PLAN-ACTION.md) — la méthode complète, étape par étape.
+3. [CIBLES-A-SIGNALER.md](CIBLES-A-SIGNALER.md) — les sites, applications, comptes
    Telegram/Facebook/Instagram/TikTok et serveurs Discord à signaler, avec leur statut.
-3. [OU-SIGNALER.md](OU-SIGNALER.md) — tous les endroits où signaler, par type de cible.
-4. [ETUDE-SITE-ET-CODE.md](ETUDE-SITE-ET-CODE.md) — comment étudier un site et son
+4. [OU-SIGNALER.md](OU-SIGNALER.md) — tous les endroits où signaler, par type de cible.
+5. [ETUDE-SITE-ET-CODE.md](ETUDE-SITE-ET-CODE.md) — comment étudier un site et son
    code public pour en sortir le maximum d'informations, relier les réseaux et
    trouver un éventuel dépôt GitHub public.
-5. [DOSSIER-CIBLE-MODELE.md](DOSSIER-CIBLE-MODELE.md) — fiche d'empreintes à remplir
+6. [DOSSIER-CIBLE-MODELE.md](DOSSIER-CIBLE-MODELE.md) — fiche d'empreintes à remplir
    pour chaque cible.
-6. [REGISTRE-SIGNALEMENTS.md](REGISTRE-SIGNALEMENTS.md) — ce qui a déjà été envoyé,
+7. [REGISTRE-SIGNALEMENTS.md](REGISTRE-SIGNALEMENTS.md) — ce qui a déjà été envoyé,
    accepté, bloqué ou reste à faire. À mettre à jour après chaque envoi.
-7. [MODELES-TEXTES-EN.md](MODELES-TEXTES-EN.md) — modèles de textes de signalement
+8. [MODELES-TEXTES-EN.md](MODELES-TEXTES-EN.md) — modèles de textes de signalement
    en anglais, à adapter à chaque cible et à chaque canal.
 
 ## Règles qui ne changent jamais
