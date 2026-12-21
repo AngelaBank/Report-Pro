@@ -192,3 +192,15 @@ pas un site fermé.
 Une ronde est terminée quand chaque canal prévu est soit envoyé avec
 confirmation, soit consigné comme bloqué avec la raison exacte et ce qui le
 débloquerait.
+
+## Signaler aussi tous les comptes liés (règle de l'utilisateur, 2026-12-21)
+
+Pour chaque cible, signaler non seulement le site, mais aussi tous ses comptes
+et numéros publiés : WhatsApp (formulaire officiel whatsapp.com/contact;
+WhatsApp ne répond plus aux courriels; le numéro de contact de l'expéditeur
+approuvé par l'utilisateur est son numéro de boutique, comme coordonnée
+seulement, jamais comme cible), Telegram (abuse@telegram.org et dans
+l'application), Instagram, Facebook, TikTok, Discord, Linktree/lnk.bio/hoo.be/
+Beacons, et tout autre compte lié trouvé dans l'étude. Aucun message aux
+vendeurs sans le go explicite de l'utilisateur. Chaque numéro et compte exact
+est montré à l'utilisateur et approuvé avant envoi, comme les pages.
