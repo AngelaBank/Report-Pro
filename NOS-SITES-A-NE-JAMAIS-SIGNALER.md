@@ -68,7 +68,7 @@ Chaque blog existe en version Cloudflare et en version GitHub. Les deux sont à 
 
 ## Nos pages publicitaires (Linktree et du genre)
 
-Linktree, premier compte (kaliwinki09@gmail.com) :
+Linktree, premier compte :
 
 - [linktr.ee/officialprop](https://linktr.ee/officialprop)
 - [linktr.ee/officialprop.ca](https://linktr.ee/officialprop.ca)
@@ -97,7 +97,7 @@ Autres plateformes :
 - Discord : le Discord de la boutique (les commandes y arrivent). Toute page
   qui renvoie vers notre Discord, notre Telegram ou notre WhatsApp est une de
   nos pages : ne pas la signaler.
-- Courriels de signalement : kaliwinki09@gmail.com, kiwikawi@muse.ai
+- Courriel de signalement : kiwikawi@muse.ai (alias Claude Grenier)
 
 ## Notre GitHub et nos dépôts
 
