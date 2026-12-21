@@ -1,5 +1,10 @@
 # Plan d'action de signalement — méthode
 
+> ⛔ **Règle numéro 1 :** ne jamais signaler nos propres sites, blogs, pages
+> publicitaires ou comptes. Lire d'abord
+> [NOS-SITES-A-NE-JAMAIS-SIGNALER.md](NOS-SITES-A-NE-JAMAIS-SIGNALER.md) et
+> passer son test obligatoire avant chaque signalement.
+
 Objectif : faire fermer ou bloquer les sites et comptes frauduleux listés dans
 [CIBLES-A-SIGNALER.md](CIBLES-A-SIGNALER.md), en répétant de façon organisée les
 signalements déjà faits, en les optimisant, et en utilisant les deux adresses de
