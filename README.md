@@ -36,6 +36,8 @@ référence de travail pour les agents qui font les signalements, pas de page pu
 9. [AGENTS.md](AGENTS.md) — instructions courtes que tout agent lit en premier.
 10. [COMMANDES-POUR-LES-AGENTS.md](COMMANDES-POUR-LES-AGENTS.md) — commandes
     prêtes à copier-coller pour lancer un agent sur une tâche.
+11. [TABLEAU-DE-BORD.md](TABLEAU-DE-BORD.md) — compteurs : cibles en ligne,
+    bloquées, fermées, efficacité des canaux, prochaines actions.
 
 ## Règles qui ne changent jamais
 
