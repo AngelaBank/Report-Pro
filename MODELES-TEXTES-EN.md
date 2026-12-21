@@ -83,3 +83,28 @@ visible — attach dated screenshot]. Please escalate the review and confirm wha
 action will be taken.
 
 Claude Grenier, [email]
+
+## Adapter le texte au canal (décidé le 2026-12-21)
+
+Chaque canal bloque pour une raison différente; le texte doit parler sa langue :
+
+- **Plateforme** (Linktree, lnk.bio, Instagram, Telegram, Discord, hébergeur de
+  boutique) : violation de ses règles. Nommer la règle visée (fraude, vente de
+  produits interdits, usurpation), donner le lien exact du compte ou de la page,
+  demander le retrait. C'est le canal le plus rapide : bannissement lnk.bio en
+  moins d'un jour le 2026-12-20.
+- **Registraire / hébergeur / CDN** : abus du domaine ou du service. Donner le
+  domaine exact, la date d'enregistrement, les promesses frauduleuses citées
+  mot pour mot, le moyen de paiement demandé, et demander la suspension.
+  Vérifier le vrai registraire à la source officielle avant l'envoi.
+- **Fournisseur de sécurité** (Google, Microsoft, Norton, FortiGuard, etc.) :
+  classification de l'URL. Donner l'URL exacte, la catégorie demandée
+  (fraud, phishing, illegal or unethical), un résumé factuel court. Pas de
+  longue histoire : ces formulaires classent des URL, ils ne jugent pas des
+  dossiers.
+- **Autorité** (Centre antifraude, Bureau de la concurrence, APWG) : dossier de
+  fraude. Faits datés, montants seulement s'ils sont réels et prouvés, comptes
+  et numéros publiés par la cible, liens avec les autres cibles. Victime ou
+  témoin, toujours la vérité sur son propre statut.
+- **Relance** : citer la référence du premier envoi, apporter une preuve
+  nouvelle ou un angle différent, rester court. Voir RELANCES.md pour les délais.
