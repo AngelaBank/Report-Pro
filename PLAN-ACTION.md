@@ -83,8 +83,13 @@ rejetés comme doublons :
   chaque texte est adapté au canal et met l'accent sur un angle de preuve
   différent (ex. un texte sur les promesses d'usage frauduleux, l'autre sur le
   paiement crypto et l'absence de recours). Jamais un copier-coller identique.
-- Ne jamais prétendre être deux victimes différentes ni inventer deux pertes.
-  Les deux envois décrivent les mêmes faits vérifiables.
+- **Victime ou témoin, toujours la vérité.** Ce répertoire sert aussi aux
+  vraies victimes : une victime décrit sa propre perte réelle, avec ses
+  preuves (montant, date, captures de paiement vérifiées). Un témoin signale
+  en témoin, à partir des faits publics vérifiables. Dans les deux cas, on
+  n'invente jamais un achat, une perte ou une non-livraison, et les deux
+  envois d'une même ronde décrivent les mêmes faits — jamais deux pertes
+  différentes.
 - Si le canal bloque les doublons, n'a pas de champ de contact ou exige un
   compte : un seul envoi, et le consigner (ex. Microsoft : 1 par cible).
 - Nom du signaleur : Claude Grenier, tel que dirigé par l'utilisateur le
