@@ -107,7 +107,11 @@ Règles d'usage :
 
 ## 5. Répéter et optimiser les signalements déjà faits
 
-- Partir du registre : ne pas renvoyer aveuglément ce qui est déjà accepté.
+- Partir du registre : vérifier qui a déjà signalé quoi, avec quel numéro de
+  dossier. Plusieurs agents qui signalent la même cible comptent comme des
+  signalements uniques, pas des doublons; le registre coordonne, il n'empêche
+  pas. Respecter seulement un destinataire qui demande explicitement de ne
+  plus recevoir de signalements pour une URL, et le consigner.
   Vérifier d'abord le résultat (classification, bannissement, fermeture).
 - **Relance** quand : la cible est toujours en ligne après le délai de révision
   annoncé par le canal (souvent 24 h à quelques jours ouvrables), ou quand il y a
