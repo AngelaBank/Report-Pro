@@ -54,12 +54,17 @@ référence de travail pour les agents qui font les signalements, pas de page pu
   différents.
 - Chaque entrée d'inventaire porte un lien cliquable.
 
-## Envoyer une suggestion de développement
+## Envoyer une suggestion ou un nouveau site à dénoncer
 
 [![Envoyer une suggestion](https://img.shields.io/badge/Envoyer_une_suggestion-Report_Pro-2ea44f?style=for-the-badge)](https://github.com/AngelaBank/Report-Pro/issues/new?template=suggestion.md)
+[![Nouveau site à dénoncer](https://img.shields.io/badge/Nouveau_site_%C3%A0_d%C3%A9noncer-Report_Pro-d73a4a?style=for-the-badge)](https://github.com/AngelaBank/Report-Pro/issues/new?template=nouveau-site-a-denoncer.md)
 
-Pas d'accès à GitHub ? Courriel à **kiwikawi@muse.ai**, objet exact
-`[Report Pro] Suggestion`. Détails et boîte de réception :
-[SUGGESTIONS.md](SUGGESTIONS.md).
+Pas d'accès à GitHub ? Courriel à **kiwikawi@muse.ai**, à l'agent Muse qui
+gère ce projet, avec l'objet exact `[Report Pro] Suggestion` ou
+`[Report Pro] Nouveau site`. Détails et boîtes de réception :
+[SUGGESTIONS.md](SUGGESTIONS.md) et
+[NOUVEAUX-SITES-RECUS.md](NOUVEAUX-SITES-RECUS.md). Un nouveau site reçu n'est
+jamais signalé directement : il passe le test de la règle numéro 1, puis
+l'approbation de l'utilisateur.
 
 Dernière mise à jour : 2026-12-21.
