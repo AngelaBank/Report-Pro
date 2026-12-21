@@ -21,7 +21,13 @@ Pour chaque cible, constituer un dossier court et vérifiable :
 - Captures d'écran datées des affirmations problématiques (promesses d'usage en
   banque/magasin/distributeur, « indétectable », paiement crypto seulement,
   faux avis, usurpation d'un autre site, etc.).
-- Registraire et hébergeur (WHOIS officiel du registre pour les .ca), adresses
+- Registraire et hébergeur vérifiés à la source officielle avant tout envoi
+  (WHOIS officiel du registre, ACEI/CIRA pour les .ca; jamais un WHOIS de
+  seconde main possiblement périmé — erreur vécue : GoDaddy signalé alors que
+  le registraire réel était Openprovider). Ne jamais déclarer un registraire,
+  un hébergeur ou une absence de produit à partir d'un sitemap, d'un simple
+  test technique ou de l'affirmation d'un autre agent : les filtres
+  anti-robots donnent de faux 404 et les sitemaps ratent des pages. Adresses
   abuse publiques, plateforme d'hébergement de la boutique ou de la page de liens.
 - Comptes liés : Telegram, Discord, Facebook, Instagram, TikTok, Linktree,
   lnk.bio, hoo.be, Beacons, Take.app, WhatsApp/Signal publiés par la cible.
