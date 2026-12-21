@@ -6,7 +6,7 @@
 - Type : site / page de liens / Telegram / Discord / Facebook / Instagram / TikTok
 - Disposition décidée par l'utilisateur : signaler tout de suite / dénoncer sur
   ses sites jusqu'à fermeture / plus tard / fermé-exemple / en attente
-- État en direct vérifié le : en ligne / fermé / stationné / bloqué aux robots
+- État en direct vérifié le : en ligne et vendant / 410 Gone / 404 / stationné / bloqué aux robots / fermé (contrôles répétés)
 - Niveau de preuve : fort / moyen / à vérifier
 - Priorité (voir PLAN-ACTION.md, section Priorisation) :
 
@@ -45,7 +45,17 @@
 - Empreintes partagées avec :
 - Conclusion : même opérateur probable / réseau lié / aucun lien établi
 
-## Signalements
-| Date | Canal | Adresse utilisée | Confirmation/référence | Résultat | Relance prévue |
-|---|---|---|---|---|---|
-| | | | | | |
+## Signalements (dossier complet, décidé le 2026-12-21)
+
+Pour chaque envoi, garder : URL exacte signalée, date et heure, canal, agent,
+texte exact envoyé, numéro de dossier ou référence, réponse reçue, prochaine
+étape et qui doit l'approuver. Après chaque réponse, revérifier le site en
+ligne et noter son état : une réponse générique d'hébergeur ne vaut pas
+fermeture.
+
+| Date et heure | URL exacte | Canal | Agent | Référence | Réponse reçue | État revérifié | Prochaine étape / approbation |
+|---|---|---|---|---|---|---|---|
+| | | | | | | | |
+
+### Textes exacts envoyés
+- (coller ici le texte exact de chaque envoi, avec sa date et son canal)
