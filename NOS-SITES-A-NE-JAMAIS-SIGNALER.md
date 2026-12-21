@@ -12,15 +12,21 @@ détruirait le travail du projet.
 Avant de signaler quoi que ce soit, vérifier dans cet ordre :
 
 1. L'adresse ou le compte est-il dans ce fichier ? → **STOP, ne pas signaler.**
-2. La page promeut-elle ou lie-t-elle vers officialprop.ca, canadaprop.com,
-   propcanada.com ou propcanada.ca ? → **STOP, ne pas signaler.**
-3. La page porte-t-elle un filigrane OFFICIALPROP.CA, CANADAPROP.COM,
+2. La page nous recommande-t-elle, ou promeut-elle / lie-t-elle vers
+   officialprop.ca, canadaprop.com, propcanada.com ou propcanada.ca ?
+   → **STOP, ne pas signaler.**
+3. La page renvoie-t-elle vers **notre Discord, notre Telegram
+   [@propbillsofficial1](https://t.me/propbillsofficial1) ou notre WhatsApp
+   1-819-236-4360** ? → **STOP, ne pas signaler.** C'est le moyen le plus
+   simple de reconnaître nos pages : celles qui nous recommandent et celles qui
+   renvoient vers nos contacts sont à nous ou travaillent pour nous.
+4. La page porte-t-elle un filigrane OFFICIALPROP.CA, CANADAPROP.COM,
    PROPCANADA.COM ou PROPCANADA.CA ? → **STOP, c'est une de nos pages.**
-4. Le nom ressemble-t-il à un des nôtres sans être exactement un des nôtres ?
+5. Le nom ressemble-t-il à un des nôtres sans être exactement un des nôtres ?
    Vérifier lettre par lettre, surtout le S final :
    - **officialprop.ca** (singulier) = notre boutique, à recommander.
    - **OfficialProps.ca** (pluriel, avec S) = le site frauduleux fermé, à dénoncer.
-5. Propriétaire inconnu ou douteux ? → **STOP et demander à l'utilisateur.**
+6. Propriétaire inconnu ou douteux ? → **STOP et demander à l'utilisateur.**
    Ne jamais deviner.
 
 ## Nos boutiques et sites fiables
@@ -88,6 +94,9 @@ Autres plateformes :
 
 - Telegram : [@propbillsofficial1](https://t.me/propbillsofficial1)
 - WhatsApp de la boutique : 1-819-236-4360
+- Discord : le Discord de la boutique (les commandes y arrivent). Toute page
+  qui renvoie vers notre Discord, notre Telegram ou notre WhatsApp est une de
+  nos pages : ne pas la signaler.
 - Courriels de signalement : kaliwinki09@gmail.com, kiwikawi@muse.ai
 
 ## Notre GitHub et nos dépôts
