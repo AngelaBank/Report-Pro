@@ -29,8 +29,8 @@ ses propres sites.
   Ce répertoire sert aussi aux vraies victimes : une victime décrit sa propre
   perte réelle avec ses preuves; un témoin signale en témoin. Toujours la
   vérité sur son propre statut.
-- Signalements en anglais, sous l'alias Claude Grenier, avec la seule adresse
-  kiwikawi@muse.ai. Le vrai nom et l'adresse personnelle de l'utilisateur ne
+- Signalements en anglais, sous l'alias Claude Grenier avec la seule adresse
+  kiwikawi@muse.ai, utilisés quand un nom ou un contact est demandé. Le vrai nom et l'adresse personnelle de l'utilisateur ne
   paraissent jamais dans un signalement.
 - Après chaque envoi, mettre à jour le registre : cible, canal, adresse, date,
   confirmation ou référence, résultat, relance prévue.
