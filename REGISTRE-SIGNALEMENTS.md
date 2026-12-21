@@ -20,6 +20,19 @@ fait quoi et à coordonner les rondes, pas à empêcher un autre agent de
 signaler. La seule limite : si un destinataire demande explicitement de ne
 plus recevoir de signalements pour une URL, on le consigne ici et on respecte
 sa demande.
+## États d'un site (à distinguer, décidé le 2026-12-21)
+
+Noter l'état exact et la date du contrôle, jamais une conclusion hâtive :
+
+- **En ligne et vendant** : la boutique répond et prend des commandes.
+- **410 Gone** : le serveur dit que la page a été retirée volontairement.
+- **404** : peut signifier déplacé ou temporaire; revérifier le lendemain
+  avant de conclure quoi que ce soit.
+- **Domaine stationné** : page d'attente, aucune vente.
+- **Bloqué aux robots** : le site répond aux humains mais refuse les tests
+  automatisés; vérifier dans un vrai navigateur.
+- **Fermé** : seulement après des contrôles répétés à des dates différentes.
+  Un seul contrôle ne prouve jamais « fermé pour toujours ».
 
 ## OfficialProps.ca (avec S) — depuis le 2026-12-14
 
