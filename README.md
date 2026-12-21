@@ -42,6 +42,7 @@ puissent le visiter et suivre le mode d'emploi.
     bloquées, fermées, efficacité des canaux, prochaines actions.
 12. [EMPREINTES.md](EMPREINTES.md) — tableau croisé pour relier les sites entre
     eux et faire fermer les réseaux.
+0. [A-FAIRE.md](A-FAIRE.md) — la liste de choses à faire, approuvées ou à approuver.
 13. [PREUVES/](PREUVES/README.md) — captures datées prises avant chaque
     signalement, nommées par cible et par date.
 
