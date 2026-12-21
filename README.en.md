@@ -42,6 +42,7 @@ other AIs can visit it and follow the manual.
     closed, channel effectiveness, next actions.
 12. [EMPREINTES.md](EMPREINTES.md) — cross-table to link sites together and shut
     down networks.
+0. [A-FAIRE.md](A-FAIRE.md) — the to-do list, approved or awaiting approval.
 13. [PREUVES/](PREUVES/README.md) — dated captures taken before each report,
     named by target and date. See [PREUVES/INDEX.md](PREUVES/INDEX.md) before
     capturing anything.
