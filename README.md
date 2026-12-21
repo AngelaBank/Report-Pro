@@ -33,6 +33,9 @@ référence de travail pour les agents qui font les signalements, pas de page pu
    accepté, bloqué ou reste à faire. À mettre à jour après chaque envoi.
 8. [MODELES-TEXTES-EN.md](MODELES-TEXTES-EN.md) — modèles de textes de signalement
    en anglais, à adapter à chaque cible et à chaque canal.
+9. [AGENTS.md](AGENTS.md) — instructions courtes que tout agent lit en premier.
+10. [COMMANDES-POUR-LES-AGENTS.md](COMMANDES-POUR-LES-AGENTS.md) — commandes
+    prêtes à copier-coller pour lancer un agent sur une tâche.
 
 ## Règles qui ne changent jamais
 
