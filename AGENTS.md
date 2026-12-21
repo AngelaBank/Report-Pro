@@ -42,6 +42,8 @@ ses propres sites.
   courriel à kiwikawi@muse.ai avec l'objet exact `[Report Pro] Suggestion`,
   `[Report Pro] Nouveau site`, `[Report Pro] Preuve` ou `[Report Pro] Indice`,
   ou les boîtes SUGGESTIONS.md, NOUVEAUX-SITES-RECUS.md, PREUVES/ et INDICES.md.
+- Avant toute capture de preuve, consulter PREUVES/INDEX.md et ne pas refaire
+  une preuve déjà récoltée; réserver la ligne « en cours » avant de capturer.
 - Toute nouvelle page que nous créons s'ajoute le jour même à
   NOS-SITES-A-NE-JAMAIS-SIGNALER.md.
 - Chaque entrée d'inventaire porte un lien cliquable. États à ne jamais
