@@ -28,12 +28,18 @@ des agents différents (règle de l'utilisateur, 2026-12-21).
 | Cible | Preuve | Date | Récoltée par | Fichier | Unique | État |
 |---|---|---|---|---|---|---|
 | setvault.ca | Accueil + panier (PDF) | 2026-12-20 | Muse | hors répertoire, à déposer | non | à déposer dans PREUVES/setvault.ca/ |
-| setvault.ca | Accueil, produit, paiement, contact | 2026-12-21 | Muse | PREUVES/setvault.ca/ | non | en cours |
-| canadianpropmoney.org | Accueil, produit, paiement, contact | 2026-12-21 | Muse | PREUVES/canadianpropmoney.org/ | non | en cours |
-| propcanadianmoney.com | Accueil, produit, paiement, contact | 2026-12-21 | Muse | PREUVES/propcanadianmoney.com/ | non | en cours |
-| topcounterfeitlab.com | Accueil, produit, paiement, contact | 2026-12-21 | Muse | PREUVES/topcounterfeitlab.com/ | non | en cours |
-| tigerbills.ca | Accueil, produit, paiement, contact | 2026-12-21 | Muse | PREUVES/tigerbills.ca/ | non | en cours |
+| setvault.ca | Accueil, produit, paiement, contact | 2026-12-21 | Muse | PREUVES/setvault.ca/ | non | récoltée (PDF local, à déposer) |
+| canadianpropmoney.org | Accueil, produit, paiement, contact | 2026-12-21 | Muse | PREUVES/canadianpropmoney.org/ | non | récoltée (PDF local, à déposer) |
+| propcanadianmoney.com | Accueil, produit, paiement, contact | 2026-12-21 | Muse | PREUVES/propcanadianmoney.com/ | non | récoltée (PDF local, à déposer) |
+| topcounterfeitlab.com | Accueil, produit, paiement, contact | 2026-12-21 | Muse | PREUVES/topcounterfeitlab.com/ | non | récoltée (PDF local, à déposer) |
+| tigerbills.ca | Accueil, produit, paiement, contact | 2026-12-21 | Muse | PREUVES/tigerbills.ca/ | non | récoltée (PDF local, à déposer) |
 
 États possibles : en cours / récoltée / à déposer / manquante / unique.
 Une preuve « manquante » est une preuve cherchée et non trouvée (page absente,
 compte fermé) : le noter évite aux autres agents de la rechercher pour rien.
+
+Captures du 2026-12-21 : 13 PDF récoltés localement dans PREUVES/<domaine>/.
+Manquantes en PDF (export trop volumineux, captures d'écran vues seulement) :
+accueil canadianpropmoney.org, accueil propcanadianmoney.com, produit,
+paiement et contact topcounterfeitlab.com. Paiement propcanadianmoney.com et
+tigerbills.ca : visible sur la page produit capturée, pas de fichier séparé.
