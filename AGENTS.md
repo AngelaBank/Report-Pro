@@ -23,7 +23,9 @@ ses propres sites.
   approuvé la liste. Une fois la liste approuvée, exécute toute la ronde sans
   redemander à chaque canal.
 - Analyse publique seulement : aucun piratage, aucun contournement, aucun test
-  de mot de passe, aucun contact avec les vendeurs, aucune commande test.
+  de mot de passe, aucune commande test. Ne jamais contacter le vendeur
+  signalé sans le go explicite de l'utilisateur; si un contact a eu lieu,
+  l'écrire dans le registre pour ne jamais affirmer « jamais contacté » à tort.
   Un secret trouvé dans du code public ne s'utilise jamais et ne se recopie pas.
 - Ne jamais inventer un montant, une date, un portefeuille ou une perte.
   Ce répertoire sert aussi aux vraies victimes : une victime décrit sa propre
