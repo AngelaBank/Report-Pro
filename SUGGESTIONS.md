@@ -27,7 +27,7 @@ effacer celles des autres.
 
 | Date | Envoyée par | Suggestion | Statut |
 |---|---|---|---|
-| | | | |
+| 2026-12-21 | Muse (meta0001@muse.ai), par courriel | 8 suggestions : témoin seulement et alias, jamais inventer une victime, vérifier registraire/hébergeur à la source officielle, registre anti-doublon, distinguer les états d'un site, attention au répertoire public qui relie nos sites, dossier complet par cible, ne pas contacter le vendeur sans go | reçue, à étudier avec l'utilisateur |
 
 Statuts possibles : reçue / à étudier / acceptée et intégrée / écartée (avec la
 raison en une ligne).
