@@ -118,3 +118,14 @@ avant tout nouvel envoi.
 - Instagram @setvault.ca : bloqué, aucune session connectée dans le Chrome.
 - Telegram @CADSetVault dans l'application : bloqué, Telegram Web non connecté.
 - ScamAdviser : bloqué, compte exigé, aucun créé.
+
+## canadianpropmoney.org et propcanadianmoney.com — ronde du 2026-12-21
+
+10 envois acceptés, un par canal et par site, Claude Grenier / kiwikawi@muse.ai,
+témoin : Google Safe Browsing 2/2, Microsoft 2/2, Norton 2/2 (contestations,
+sites classés « Sécurisé », examen 48 h ouvrables), FortiGuard 2/2
+(canadianpropmoney.org était Business/Moderate Risk, recatégorisation demandée;
+propcanadianmoney.com déjà Illegal or Unethical/High Risk depuis le 2026-12-20,
+maintien demandé), Centre antifraude 2/2 : canadianpropmoney.org référence
+2026-NYRJ-2AFE-N, propcanadianmoney.com référence 2026-N5Y4-TU5A-W.
+Reste : registraire/hébergeur vérifiés à la source, APWG, ScamAdviser.
