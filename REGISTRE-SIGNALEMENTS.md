@@ -148,3 +148,4 @@ Reste : registraire/hébergeur vérifiés à la source, APWG, ScamAdviser.
 - 2026-12-22 ccgloballovers.com 5/5, 2026-DFY6-736Z-3.
 - 2026-12-22 moneycraving.site 5/5, 2026-43M2-DS6T-H.
 - 2026-12-22 eazypassshop.com 5/5, 2026-FXH3-7STQ-A.
+- 2026-12-22 FortiGuard buyclonecards.com reclassé Illegal or Unethical.
