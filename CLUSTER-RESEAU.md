@@ -15,3 +15,25 @@ Liens observés entre les sites ci-dessous. À mentionner dans les signalements 
 - Citer le lien applicable ci-dessus quand on signale l'un de ces sites.
 - Nommer les deux sites liés et l'indice qui les relie (textes identiques, page `buy-clone-cards`, contacts, FranTech, clone).
 - Joindre les preuves du lien (captures, URL des pages concernées) au signalement.
+
+## Continuer d'analyser les petits détails des liens
+
+Recouper entre les sites, et consigner ici chaque recoupement :
+
+- renvois directs d'un site vers un autre ;
+- codes promo partagés ou repris ;
+- adresses (postales, courriel) communes ou proches ;
+- auteurs (mentions, signatures, comptes) ;
+- analytics (identifiants de mesure partagés) ;
+- favicon identiques ou repris ;
+- adresses crypto réutilisées.
+
+Mentionner ces recoupements dans les signalements, avec les preuves (captures, URL).
+
+## Indices Proton à suivre
+
+| Indice | Détail |
+|---|---|
+| setvault | Clone d'OfficialProps ; codes XMAS |
+| propcanadian / tigerbills | Suite 210 |
+| darkvault | Texte « Undetected » |
