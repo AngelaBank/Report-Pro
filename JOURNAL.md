@@ -15,3 +15,4 @@ touchés. Une ligne par bloc de travail, pas par fichier.
 | 2026-12-21 | Muse (kiwikawi@muse.ai) | Fiches des 43 dossiers du balayage créées dans FICHES/ (38 nouvelles + 5 existantes) et FICHES/INDEX.md |
 
 - 2026-12-22 : Wix a désactivé superbanknotes.wixsite.com/fakemoney pour violation de ses conditions (réponse 3 h 26 EST, réf. Wix 073900410, dossier 3000553509, Centre antifraude 2026-UK9K-UB4F-Z). Fermeture confirmée par la plateforme. Telegram @Superbills reste à signaler.
+- 2026-12-22 : rondes tigerbills.ca (2026-AR6Z-ZP5V-E) et superbillslab.com (2026-Y5PG-XGCQ-H) terminées 5/5, documentation transmise à Bela Fox.
