@@ -19,3 +19,5 @@ touchés. Une ligne par bloc de travail, pas par fichier.
 - 2026-12-22 agent préparation 20 points: manifest, brouillons Telegram 7, registraire/réputation/Interac NV, 11 nouveaux candidats CAD, aucun envoi.
 - 2026-12-22 : nouvel essai WhatsApp programmé — premier numéro +1 819 952-8560 (propcanadianmoney.com) refusé par le formulaire officiel (« Une erreur est survenue. Veuillez patienter et réessayer. »), arrêt sans réessai, les 2 autres numéros non tentés; registre mis à jour.
 - 2026-12-22 cloncardnotes WebNIC 3002395, captures à compléter, aucun renvoi sans go.
+- 2026-12-22 documentation soir sans envoi: fiches ccgloballovers/eazypassshop, relances, DOCUMENTATION-2026-12-22-SOIR.md.
+- 2026-12-22 WebNIC preparation poussee, aucun envoi.
