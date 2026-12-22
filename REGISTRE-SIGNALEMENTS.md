@@ -135,3 +135,7 @@ Reste : registraire/hébergeur vérifiés à la source, APWG, ScamAdviser.
 - 2026-12-22 superbillslab.com : Google/Microsoft/Norton/FortiGuard/Centre antifraude acceptés, réf. 2026-Y5PG-XGCQ-H.
 - 2026-12-22 Telegram : 5 courriels envoyés (@Officialpropsonlychannel, @OfficialPropsVouches, @topnotchbanknotes, theofficialcanadadistribution1, @Craigbills87), 7 bloqués limite quotidienne à renvoyer 2026-12-23.
 - 2026-12-22 legalcounterfeitnotes.com : 5/5 acceptés, Centre antifraude 2026-DRJ3-PNEB-C.
+- 2026-12-22 popularbanknotes.com 5/5, Centre antifraude 2026-6EXK-RSRT-V.
+- 2026-12-22 clonedcarddroppers.com 5/5, 2026-TCD5-P8QK-C.
+- 2026-12-22 darkvaultstore.com 5/5, 2026-7WV9-B8WB-H.
+- 2026-12-22 officiallookhub.com 5/5, 2026-G4QZ-QRKX-R.
