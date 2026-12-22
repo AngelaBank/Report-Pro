@@ -24,3 +24,4 @@ Centre antifraude du Canada.
 
 - 2026-12-22 : Wix a désactivé superbanknotes.wixsite.com/fakemoney pour violation de ses conditions (réponse 3 h 26 EST, réf. Wix 073900410, dossier 3000553509, Centre antifraude 2026-UK9K-UB4F-Z). Fermeture confirmée par la plateforme. Telegram @Superbills reste à signaler.
 - 2026-12-22 FortiGuard buyclonecards Illegal or Unethical.
+- 2026-12-22 FortiGuard a reclassé « Illegal or Unethical » : topcounterfeitnotes.com/buy-cad-bills-2026-guide/ (mise à jour 15 h 28 EST), ccgloballovers.com/product/counterfeit-100-cad-bills/ (15 h 52 EST), eazypassshop.com/product/cloned-credit-cards/ (15 h 51 EST), moneycraving.site/product/buy-fake-money-canada/ (15 h 56 EST). Classé ne veut pas dire fermé. Courriels reçus à kiwikawi@muse.ai à 15 h 30 et 15 h 57 EST.
