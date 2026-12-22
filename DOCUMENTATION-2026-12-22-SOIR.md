@@ -2,7 +2,7 @@
 Prêt pour Bela Fox. Aucun signalement, aucun contact vendeur, sites protégés intacts.
 
 ## Fiches
-- 63 fiches (ajout ccgloballovers.com, eazypassshop.com avec références).
+- 62 fiches + index (corrigé après vérification locale : 18 fiches manquaient à l’index, ajoutées localement) (ajout ccgloballovers.com, eazypassshop.com avec références).
 - Candidates restantes: super-noteslab.com, darkwebmarketsupply.com pages montrées; ultimatecounterfeit/clonedcardplug/counterfeitbanknotebills/allbanknote en attente de page CAD exacte/vivant.
 
 ## Registre
