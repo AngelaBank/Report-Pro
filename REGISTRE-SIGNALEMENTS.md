@@ -153,3 +153,4 @@ Reste : registraire/hébergeur vérifiés à la source, APWG, ScamAdviser.
 - 2026-12-22 WhatsApp Support, courriel reçu 16 h 25 EST : dossier 2035912960700957 pour le signalement du +1 647 925-5821 (canadianpropmoney.org). Le courriel est un sondage de satisfaction; il ne confirme ni bannissement ni fermeture.
 - 2026-12-22 discreetclonedcard.com 5/5, 2026-ASSE-CPRR-T.
 - 2026-12-22 allbanknote.com 5/5, 2026-NRQ3-R34H-G.
+- 2026-12-22 authenticnotesandcards.com 5/5, 2026-BQXK-4CC2-B.
