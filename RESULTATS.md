@@ -23,3 +23,4 @@ Compteurs au 2026-12-21 : 1 site fermé, 1 compte banni, 5 recatégorisations,
 Centre antifraude du Canada.
 
 - 2026-12-22 : Wix a désactivé superbanknotes.wixsite.com/fakemoney pour violation de ses conditions (réponse 3 h 26 EST, réf. Wix 073900410, dossier 3000553509, Centre antifraude 2026-UK9K-UB4F-Z). Fermeture confirmée par la plateforme. Telegram @Superbills reste à signaler.
+- 2026-12-22 FortiGuard buyclonecards Illegal or Unethical.
