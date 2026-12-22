@@ -21,3 +21,5 @@ touchés. Une ligne par bloc de travail, pas par fichier.
 - 2026-12-22 cloncardnotes WebNIC 3002395, captures à compléter, aucun renvoi sans go.
 - 2026-12-22 documentation soir sans envoi: fiches ccgloballovers/eazypassshop, relances, DOCUMENTATION-2026-12-22-SOIR.md.
 - 2026-12-22 WebNIC preparation poussee, aucun envoi.
+- 2026-12-22 rapport continu sans envoi, RAPPORT-CONTINU-2026-12-22.md.
+- 2026-12-22 documentation fin d'après-midi sans envoi ni push : 4 reclassements FortiGuard (topcounterfeitnotes, ccgloballovers, eazypassshop, moneycraving) et dossier WhatsApp 2035912960700957 inscrits localement au registre et aux résultats, en attente du go pour pousser.
