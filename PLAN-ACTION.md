@@ -204,3 +204,4 @@ l'application), Instagram, Facebook, TikTok, Discord, Linktree/lnk.bio/hoo.be/
 Beacons, et tout autre compte lié trouvé dans l'étude. Aucun message aux
 vendeurs sans le go explicite de l'utilisateur. Chaque numéro et compte exact
 est montré à l'utilisateur et approuvé avant envoi, comme les pages.
+- Un courriel par signalement (règle de l'utilisateur, 2026-12-22) : chaque compte, numéro ou site signalé par courriel fait l'objet de son propre courriel, un par un, jamais plusieurs cibles regroupées dans un même envoi.
