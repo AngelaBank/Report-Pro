@@ -142,3 +142,6 @@ Reste : registraire/hébergeur vérifiés à la source, APWG, ScamAdviser.
 - 2026-12-22 calidadnotes.com 5/5, 2026-AY59-G8RJ-N.
 - 2026-12-22 counterfeitfutures.com 4/5 confirmés, Microsoft incertain non répété, 2026-9R9Q-GA7Y-4.
 - 2026-12-22 counterfeit-note.com 5/5, 2026-BFGN-H83K-G.
+- 2026-12-22 WhatsApp (formulaire officiel whatsapp.com/contact, nouvel essai programmé ~10 h 30 EST, un formulaire par numéro, Claude Grenier / kiwikawi@muse.ai, témoin) : premier numéro +1 819 952-8560 ([propcanadianmoney.com](https://www.propcanadianmoney.com/)) — envoi refusé par le site après un seul clic, message exact affiché : « Une erreur est survenue. Veuillez patienter et réessayer. » Aucune confirmation, aucune référence. Arrêt immédiat selon la consigne, sans réessai : +1 406 260 9716 / lien réel +1 604 302-6455 ([topcounterfeitlab.com](https://topcounterfeitlab.com/)) et +1 647-325-6696 ([tigerbills.ca](https://tigerbills.ca/)) non tentés. Les 3 numéros restent à signaler; prochain essai seulement sur le go de l'utilisateur.
+- 2026-12-22 topcounterfeitnotes.com 5/5, 2026-JPZ6-NKUN-5.
+- 2026-12-22 buyclonecards.com 5/5, 2026-GK6K-6SHT-P.
