@@ -25,3 +25,5 @@
 - Prochaine étape : Revérifier, approbation plateforme Wix + comptes. Aucun signalement sans montrer les pages exactes
   à l'utilisateur et obtenir son approbation. Aucun contact avec le vendeur
   sans son go explicite.
+
+- superbanknotes.wixsite.com/fakemoney : preuve manquante — aucun des agents n'a de capture d'écran d'avant sa désactivation par Wix le 2026-12-22 (réf. 073900410). Aucune capture fabriquée après coup, sauf si l'autre agent dépose ses captures avec leur date.
