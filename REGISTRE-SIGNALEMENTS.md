@@ -156,3 +156,4 @@ Reste : registraire/hébergeur vérifiés à la source, APWG, ScamAdviser.
 - 2026-12-22 authenticnotesandcards.com 5/5, 2026-BQXK-4CC2-B.
 - 2026-12-22 darkwebmarketsupply.com 4/5 confirmés, Norton incertain, 2026-KKVA-PF3W-S.
 - 2026-12-22 super-noteslab.com 4/5 confirmés, Norton incertain, 2026-5MW8-DEUH-W.
+- 2026-12-22 take.app/officialpropsinc 4/5 confirmés Norton incertain 2026-UJ86-EWSR-W.
