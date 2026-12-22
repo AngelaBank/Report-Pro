@@ -154,3 +154,5 @@ Reste : registraire/hébergeur vérifiés à la source, APWG, ScamAdviser.
 - 2026-12-22 discreetclonedcard.com 5/5, 2026-ASSE-CPRR-T.
 - 2026-12-22 allbanknote.com 5/5, 2026-NRQ3-R34H-G.
 - 2026-12-22 authenticnotesandcards.com 5/5, 2026-BQXK-4CC2-B.
+- 2026-12-22 darkwebmarketsupply.com 4/5 confirmés, Norton incertain, 2026-KKVA-PF3W-S.
+- 2026-12-22 super-noteslab.com 4/5 confirmés, Norton incertain, 2026-5MW8-DEUH-W.
