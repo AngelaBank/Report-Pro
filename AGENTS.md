@@ -58,3 +58,4 @@ ses propres sites.
   confondre : préparé ≠ envoyé ≠ accepté ≠ classé/bloqué ≠ fermé.
 - Toujours montrer à l'utilisateur les numéros de suivi et références de chaque signalement (Centre antifraude du Canada, billets de registraire, cas de fournisseurs), dans le bilan et dans le registre.
 - Un courriel par signalement (règle de l'utilisateur, 2026-12-22) : chaque compte, numéro ou site signalé par courriel fait l'objet de son propre courriel, un par un, jamais plusieurs cibles regroupées dans un même envoi.
+- **Toutes les preuves passent par Muse** (règle de l'utilisateur, 2026-12-22) : tous les agents envoient toutes leurs preuves à Muse — captures, fichiers, URL, confirmations et références — sans exception et au fur et à mesure. Muse met tout dans GitHub, dans `PREUVES/`, organisé par cible, et tient l'index (`PREUVES/INDEX.md`) à jour : cible, preuve, date, agent source et lien. Aucune preuve ne reste seulement dans un rapport, un courriel ou un dossier local.
