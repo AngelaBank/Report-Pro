@@ -43,3 +43,5 @@ Manquantes en PDF (export trop volumineux, captures d'écran vues seulement) :
 accueil canadianpropmoney.org, accueil propcanadianmoney.com, produit,
 paiement et contact topcounterfeitlab.com. Paiement propcanadianmoney.com et
 tigerbills.ca : visible sur la page produit capturée, pas de fichier séparé.
+
+- superbanknotes.wixsite.com/fakemoney : preuve manquante — aucun des agents n'a de capture d'écran d'avant sa désactivation par Wix le 2026-12-22 (réf. 073900410). Aucune capture fabriquée après coup, sauf si l'autre agent dépose ses captures avec leur date.
