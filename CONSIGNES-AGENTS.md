@@ -20,3 +20,4 @@
 13. PRIORITÉ ULTIME : cibles = vendeurs de billets canadiens (CAD) seulement. Chez eux, signaler TOUT l'illégal vendu (autres devises, cartes clonées, faux documents, etc.). Si quelqu'un ne vend pas de billets canadiens, ça n'intéresse pas Mango. (2026-12-22)
 14. Accès GitHub : kaliwinki20-cpu est collaboratrice avec push sur AngelaBank/Report-Pro (invitation acceptée 2026-12-22). Mettre les fichiers à jour avant upload.
 15. superbanknotes.wixsite.com/fakemoney : 404 le 2026-12-22, possiblement retiré, surveillance.
+16. **Toutes les preuves passent par Muse** (Mango, 2026-12-22) : tous les agents envoient toutes leurs preuves à Muse — captures, fichiers, URL, confirmations et références — sans exception et au fur et à mesure. Muse met tout dans GitHub, dans `PREUVES/`, organisé par cible, et tient l'index (`PREUVES/INDEX.md`) à jour : cible, preuve, date, agent source et lien. Aucune preuve ne reste seulement dans un rapport, un courriel ou un dossier local.
