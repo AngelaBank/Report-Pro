@@ -134,3 +134,4 @@ Reste : registraire/hébergeur vérifiés à la source, APWG, ScamAdviser.
 - 2026-12-22 tigerbills.ca : Google/Microsoft/Norton/FortiGuard/Centre antifraude acceptés, réf. 2026-AR6Z-ZP5V-E.
 - 2026-12-22 superbillslab.com : Google/Microsoft/Norton/FortiGuard/Centre antifraude acceptés, réf. 2026-Y5PG-XGCQ-H.
 - 2026-12-22 Telegram : 5 courriels envoyés (@Officialpropsonlychannel, @OfficialPropsVouches, @topnotchbanknotes, theofficialcanadadistribution1, @Craigbills87), 7 bloqués limite quotidienne à renvoyer 2026-12-23.
+- 2026-12-22 legalcounterfeitnotes.com : 5/5 acceptés, Centre antifraude 2026-DRJ3-PNEB-C.
