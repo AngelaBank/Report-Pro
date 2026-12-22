@@ -1,4 +1,10 @@
 # Consignes Report-Pro — très clairement
+## REGISTRAIRE — VÉRIFICATION OBLIGATOIRE AVANT TOUT ENVOI (Mango, 2026-12-22)
+- **Faire très attention de trouver comme il faut le registraire AVANT de commencer les plaintes : c'est désagréable quand le destinataire est le mauvais. Aucun envoi sans registraire confirmé.**
+- **Vérification obligatoire, toujours, pour tous les agents, avant chaque envoi :** vérifier le domaine exact dans le RDAP/WHOIS officiel **ICANN Lookup** (lookup.icann.org); noter **registraire, numéro IANA et courriel abuse**; recouper avec une **2e source**. Si doute ou contradiction : **NE PAS ENVOYER**, escalader à Muse/Mango. Consigner la preuve de vérification (**date, source, registraire**) dans le registre.
+- **Exemple de correction :** `counterfeitbanknotes.com` n'est **pas** chez WebNIC; son registraire est **Hello Internet Corp (IANA 1924)**, courriel abuse **abuse@hello.co**. Ne plus envoyer à WebNIC pour ce domaine.
+
+## Règle de base
 
 1. Étudier le GitHub AngelaBank/Report-Pro au complet avant de travailler.
 2. Commencer une nouvelle discussion Signalements de son côté.
