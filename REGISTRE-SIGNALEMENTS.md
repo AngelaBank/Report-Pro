@@ -139,3 +139,6 @@ Reste : registraire/hébergeur vérifiés à la source, APWG, ScamAdviser.
 - 2026-12-22 clonedcarddroppers.com 5/5, 2026-TCD5-P8QK-C.
 - 2026-12-22 darkvaultstore.com 5/5, 2026-7WV9-B8WB-H.
 - 2026-12-22 officiallookhub.com 5/5, 2026-G4QZ-QRKX-R.
+- 2026-12-22 calidadnotes.com 5/5, 2026-AY59-G8RJ-N.
+- 2026-12-22 counterfeitfutures.com 4/5 confirmés, Microsoft incertain non répété, 2026-9R9Q-GA7Y-4.
+- 2026-12-22 counterfeit-note.com 5/5, 2026-BFGN-H83K-G.
