@@ -15,3 +15,4 @@ l'autre : les plateformes ferment le réseau, pas seulement une page.
 
 À compléter après lecture du HTML brut : identifiants Analytics/GTM/pixel,
 balises de vérification, favicon, adresses crypto publiées, dépôt GitHub public.
+- 2026-12-22 clusters Bela Fox : getcardsclones/globalnotelab texte quasi identique; superbanknotes/supercurrencies Telegram @buysupercurrencies partagé; tigerbills/superbillslab FranTech à revérifier pour superbillslab; OfficialProps 11 entrées, setvault.ca clone à ajouter.
