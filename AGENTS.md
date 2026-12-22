@@ -57,3 +57,4 @@ ses propres sites.
 - Chaque entrée d'inventaire porte un lien cliquable. États à ne jamais
   confondre : préparé ≠ envoyé ≠ accepté ≠ classé/bloqué ≠ fermé.
 - Toujours montrer à l'utilisateur les numéros de suivi et références de chaque signalement (Centre antifraude du Canada, billets de registraire, cas de fournisseurs), dans le bilan et dans le registre.
+- Un courriel par signalement (règle de l'utilisateur, 2026-12-22) : chaque compte, numéro ou site signalé par courriel fait l'objet de son propre courriel, un par un, jamais plusieurs cibles regroupées dans un même envoi.
