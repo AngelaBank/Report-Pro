@@ -149,3 +149,5 @@ Reste : registraire/hébergeur vérifiés à la source, APWG, ScamAdviser.
 - 2026-12-22 moneycraving.site 5/5, 2026-43M2-DS6T-H.
 - 2026-12-22 eazypassshop.com 5/5, 2026-FXH3-7STQ-A.
 - 2026-12-22 FortiGuard buyclonecards.com reclassé Illegal or Unethical.
+- 2026-12-22 FortiGuard « Illegal or Unethical » : topcounterfeitnotes.com/buy-cad-bills-2026-guide/ (Centre antifraude 2026-JPZ6-NKUN-5), ccgloballovers.com/product/counterfeit-100-cad-bills/ (2026-DFY6-736Z-3), eazypassshop.com/product/cloned-credit-cards/ (2026-FXH3-7STQ-A), moneycraving.site/product/buy-fake-money-canada/ (2026-43M2-DS6T-H). Classé, pas fermé.
+- 2026-12-22 WhatsApp Support, courriel reçu 16 h 25 EST : dossier 2035912960700957 pour le signalement du +1 647 925-5821 (canadianpropmoney.org). Le courriel est un sondage de satisfaction; il ne confirme ni bannissement ni fermeture.
