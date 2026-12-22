@@ -108,3 +108,5 @@ obligatoire par courriel à kiwikawi@muse.ai, objet `[Report Pro] Rapport`.
   (RELANCES.md). Lundi : nouveaux compétiteurs, nouveautés seulement.
 - Après chaque ronde : registre, tableau de bord, fiches, relances,
   journal, résultats, cette liste, rapport `[Report Pro] Rapport`.
+
+- 2026-12-22 : Wix a désactivé superbanknotes.wixsite.com/fakemoney pour violation de ses conditions (réponse 3 h 26 EST, réf. Wix 073900410, dossier 3000553509, Centre antifraude 2026-UK9K-UB4F-Z). Fermeture confirmée par la plateforme. Telegram @Superbills reste à signaler.
