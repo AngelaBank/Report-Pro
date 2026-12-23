@@ -159,3 +159,4 @@ Reste : registraire/hébergeur vérifiés à la source, APWG, ScamAdviser.
 - 2026-12-22 take.app/officialpropsinc 4/5 confirmés Norton incertain 2026-UJ86-EWSR-W.
 - 2026-12-22 realmoneyworld.com 5/5 2026-877W-UW9N-D.
 - 2026-12-22 worldnoteslab.com 5/5 2026-C5FF-WPD4-6.
+- 2026-12-22 propsmoneymaster.com 5/5 2026-66ZQ-8J4A-E.
