@@ -49,3 +49,11 @@ Mise à jour : 2026-12-24. Sources : registre-local.md, ETAT-CONSOLIDE-2026-12-2
 - **5 fermetures/suspensions avec action gestionnaire prouvée** : counterfeitbanknotes, propmoneyhub, counterfeitprintlab, superbanknotes (Wix), hoo.be/mymebills.
 - **+ 8 morts/hors ligne constatés** sans cause gestionnaire prouvée : buymoneybills, propmoneysets, setvault, official-props.company.site, fakenotesandcards, bradmoney, counterfeitbanknotebills, buy-clone-cards.
 - Le reste ci-dessus = probable/surveillance seulement.
+
+## Correction 2026-12-24 — setvault.ca retour vivant
+setvault.ca, listé mort ci-dessus (constat 2026-12-23), est REVENU VIVANT le 2026-12-24
+(Ultahost 192.142.45.102, registraire CENTRALNIC CANADA INC abuse@key-systems.net).
+Signalé le 2026-12-24 : Muse → u-abuse@ultahost.com + abuse@key-systems.net ;
+Alicia → relance abuse@key-systems.net ~15 h 08 EST. take.app/officialpropsinc vivant,
+signalé par Alicia via formulaire Take App. Surveillance des autres sites fermés aux 48 h,
+prochaine vérification 2026-12-26 après-midi.

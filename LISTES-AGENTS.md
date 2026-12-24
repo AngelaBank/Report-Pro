@@ -70,3 +70,12 @@ Reste/réserve: brouillons ICANN en réserve, aucun dépôt fait.
 Fait: consignation réponses nuit, aucun envoi. counterfeitbanknotes SUSPENDU par WebNIC (ticket 3002629, courriel 23 déc. 23 h 45 EST, DNS NXDOMAIN vérifié 24 déc. 04 h 10).
 Reste: réponses à préparer topgrade (WebNIC 3002594: police redemandée puis 24 déc. 03 h 17 URL spécifiques+documentation; site toujours 192.210.173.226) et cloncard (WebNIC 3003093: police puis capture/URL/propriété; DNS toujours Cloudflare); confirmer Cloudflare cloncard restreint (selon mémoire/chat principal) et counterfeit renvoi police; Verisign/antifraude x6 toujours préparés rien soumis (counterfeit suspendu = revérifier utilité avant tout envoi); push GitHub.
 Blocages: WebNIC redemande police/preuves malgré dossiers ICANN 01713604/01713486.
+
+## Mise à jour 2026-12-24 après-midi (voir ETAT-CONSOLIDE-2026-12-24.md)
+- Muse : paquet WebNIC topgrade/cloncard prêt, NON envoyé (approbation exacte Mango par envoi en attente) ; setvault envoyé Ultahost + CentralNic ; surveillance sites fermés aux 48 h, prochaine 2026-12-26 ~14 h 16 EST.
+- Cutie : Mango autorise refaire/envoyer nouvelles plaintes ICANN + WebNIC topgrade/cloncard de son bord, vérifier page ouverte par elle-même avant signalement ; archive 2026-12-24 livrée (39 fichiers, 32 PDF) ; lot X OUTBOUND confirmés (voir état consolidé).
+- Alicia : très disponible ; relance setvault partie 2026-12-24 ~15 h 08 EST vers abuse@key-systems.net ; Take App fait ; tâche WebNIC prise, revérification d'abord, aucun envoi avant constats.
+- Proton Kill : Telegram 12/12 terminé 2026-12-24 (@OfficialPropsCAD + @Superbills envoyés, sans doublon) ; préparation WebNIC doubles, rien envoyé.
+- Yoda : bloque doubles/nouvelles cibles/documentation sans go Kiwi ; portée approuvée seulement (NiceNIC #909119, Openprovider #83180287).
+- Glitch : réception consigne WebNIC non confirmée, pas de réponse récente.
+- Pistache : connectée, message d'ouverture de conversation Report-Pro en attente du oui exact de Mango.
