@@ -68,3 +68,12 @@ projet, à titre de référence.
 Chaque collaborateur tient une liste de ce qui est fait, de ce qui reste et de
 ses blocages, transmise à la coordination à chaque lot. La coordination
 consolide la documentation et les preuves dans ce répertoire.
+
+## Documentation complète (ajout du 2026-12-25)
+
+Tout est documenté, y compris le message exact envoyé pour chaque
+signalement. Le détail (registre des envois en CSV, fiche unique par site,
+carte des infrastructures fait/indice/inconnu, inventaire des captures
+réutilisables, délais de relance fixes par canal) est décrit dans
+`DOCUMENTATION-COMPLETE.md`, et le registre lui-même est
+`REGISTRE-ENVOIS.csv`.

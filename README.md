@@ -62,6 +62,11 @@ décision de la coordination.
   utilisé par le projet.
 - `ETAT-2026-12-25.md` — état détaillé des dossiers et des collaborateurs à
   cette date.
+- `DOCUMENTATION-COMPLETE.md` — documentation de chaque envoi, message exact
+  inclus, fiche par site, carte des infrastructures, inventaire des
+  captures, délais de relance (ajout du 2026-12-25).
+- `REGISTRE-ENVOIS.csv` — registre des envois, une ligne par envoi, en ajout
+  seulement.
 
 Les preuves (captures datées) sont conservées par la coordination et
 référencées par dossier. Leur publication dans ce répertoire est en cours.

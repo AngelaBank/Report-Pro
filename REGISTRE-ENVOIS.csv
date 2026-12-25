@@ -1,0 +1,1 @@
+id_envoi;type_ligne;corrige_id;date_heure;agent;cible_domaine;url_exacte_signalee;classe_cible;etat_cible;date_verification;canal;destinataire;contact_destinataire;verification_destinataire;statut;confirmation_ou_reference;message_exact_fichier;objet_exact;preuves;hash_sha256;relance_prevue_le;escalade_prevue;verrou_agent;verrou_expire_le;arret_demande;notes
