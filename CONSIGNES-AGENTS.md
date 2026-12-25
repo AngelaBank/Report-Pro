@@ -40,3 +40,9 @@
 - Vérifier avant chaque envoi : site encore vivant, registraire WebNIC confirmé (RDAP/WHOIS), bon destinataire. Espacer les envois au même destinataire, reformuler différemment entre agents, jamais de vrai double.
 - Toutes les preuves et textes à Muse, qui pousse dans GitHub.
 - Sites connus chez WebNIC : cloncardnotes.com (ticket 3002395, escalade forte envoyée 2026-12-22), buymoneybills.com (3002592), topgradebanknotes.com (3002594), counterfeitbanknotes.com (3002629), popularbanknotes.com (maintenance, surveillance), expwa-vas.com (candidate CAD, à revérifier RDAP/vivant avant action).
+
+## IC3 / FTC — SIGNALEMENT AUX ÉTATS-UNIS (Mango, 2026-12-24)
+- Si le registraire ou l'hébergeur aux États-Unis est vérifié par **2 sources** concordantes, ajouter un signalement à l'**IC3** (ic3.gov) et/ou à la **FTC** (reportfraud.ftc.gov), selon le cas.
+- Joindre les **captures** et les preuves recueillies, sans les modifier.
+- Signaler aussi au **Centre antifraude du Canada**.
+- **Consigner** chaque signalement (date, organisme, numéro ou confirmation) dans le registre.
