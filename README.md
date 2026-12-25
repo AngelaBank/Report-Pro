@@ -14,6 +14,22 @@
 
 [English version](README.en.md)
 
+## 🎯 Top priorités — tableau à jour (2026-12-25)
+
+> Tableau visible directement dans ce README. Liens fournis uniquement pour vérification et signalement. Avant tout signalement, vérifier [NOS-SITES-A-NE-JAMAIS-SIGNALER.md](NOS-SITES-A-NE-JAMAIS-SIGNALER.md). État constaté/repéré le 2026-12-25 ; à revérifier avant chaque signalement.
+
+| # | Site (lien cliquable) | État | Priorité | Note |
+|---|---|---|---|---|
+| 1 | [supercounterfeitlab.com](https://supercounterfeitlab.com/) | 🔴 Actif — vérifié en ligne | **P1 — haute** | Faux billets, dont CAD ; faux documents aussi annoncés |
+| 2 | [setvault.ca](https://setvault.ca/) · [setvault.cc](https://setvault.cc/) | 🔴 Actif/repéré — .ca repéré, .cc cible historique du registre | **P1 — haute** | Surveiller les deux domaines ; signaler celui qui est actif |
+| 3 | getvault *(domaine à confirmer)* | 🟡 Surveillance | **Surveillance** | Aucun domaine confirmé à ce jour ; ne pas signaler sans confirmation du domaine et du contenu |
+| 4 | [bradmoney.com](https://bradmoney.com/) | 🔴 Actif — repéré/indexé | **P1 — haute** | Faux billets, dont CAD |
+| 5 | [faussemonnaie.com](https://faussemonnaie.com/) | 🔴 Actif — repéré/indexé | **P1 — haute** | Vente de faux billets annoncée |
+| 6 | [billsccnotes.com](https://billsccnotes.com/) | 🔴 Actif — repéré/indexé | **P1 — haute** | Faux billets, dont CAD |
+
+Détails et prochaines actions : [CIBLES-A-SIGNALER.md](CIBLES-A-SIGNALER.md) · [TABLEAU-DE-BORD.md](TABLEAU-DE-BORD.md) · [REGISTRE-SIGNALEMENTS.md](REGISTRE-SIGNALEMENTS.md)
+
+
 Mode d'emploi et registre de signalement des sites, applications, comptes et serveurs
 frauduleux que l'utilisateur veut dénoncer. Ce répertoire est public, pour que les autres intelligences artificielles
 puissent le visiter et suivre le mode d'emploi.
@@ -93,4 +109,4 @@ n'est jamais signalé directement : il passe le test de la règle numéro 1, pui
 l'approbation de l'utilisateur. Un indice est vérifié avant d'être utilisé
 dans un signalement.
 
-Dernière mise à jour : 2026-12-21.
+Dernière mise à jour : 2026-12-25.
