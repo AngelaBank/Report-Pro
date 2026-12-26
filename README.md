@@ -26,7 +26,7 @@ l'objet d'une revérification avant toute nouvelle démarche.
 | 2 | canadianpropmoney.org | En ligne le 2026-12-25 ; dossier préparé, brouillon en attente d'approbation | Cloudflare (IANA 1910) / Vercel | Suivi des dossiers ouverts auprès du registraire et de l'hébergeur |
 | 3 | supercounterfeitlab.com | En ligne ; relance envoyée au registraire le 2026-12-25 avec preuves | GKG.Net (IANA 93) | Attente de réponse du registraire ; dossiers complémentaires des collaborateurs |
 | 4 | faussemonnaie.com | En ligne ; signalement confirmé envoyé le 2026-12-24 | Hello (IANA 1924) | Attente de réponse ; canaux de réputation restants |
-| 5 | billsccnotes.com | En ligne le 2026-12-24 ; signalement préparé, non lancé | NameSilo (IANA 1479) | Lancement après revérification du site et du registraire |
+| 5 | billsccnotes.com | **Désactivé le 2026-12-25** par NameSilo (ticket #33198702) ; aucune réponse revérifiée le 2026-12-25 soir | NameSilo (IANA 1479) | **Surveillance retour 48 h seulement** ; aucun nouvel envoi sans retour vivant revérifié |
 | 6 | bradmoney.com | En ligne ; signalement confirmé envoyé le 2026-12-24 | Shinjiru (IANA 1741) | Attente de réponse ; canaux de réputation restants |
 | 7 | setvault.ca | Revenu en ligne le 2026-12-24 après une période hors ligne | CentralNic Canada / UltaHost (à reconfirmer en double source) | Ronde coordonnée de signalements ; suivi du formulaire CleanDNS déjà soumis |
 | 8 | topgradebanknotes.com | En ligne ; plainte ICANN 01713604 ouverte le 2026-12-23 | WebNic.cc (IANA 460) / HostPapa | Réponse au registraire préparée, en attente de confirmation d'envoi |
@@ -50,7 +50,7 @@ clone, et figure dans le registre des cibles.
 Des sites anciennement actifs sont revérifiés toutes les 48 heures. Parmi les
 fermetures constatées : counterfeitbanknotes.com (suspendu par son registraire
 le 2026-12-23), propmoneyhub.com, counterfeitprintlab.com,
-superbanknotes.wixsite.com/fakemoney et hoo.be/mymebills. Le site
+superbanknotes.wixsite.com/fakemoney, hoo.be/mymebills et billsccnotes.com (désactivé par NameSilo le 2026-12-25, ticket #33198702, surveillance retour 48 h). Le site
 getvault.ca, dont le nom ne se résolvait pas le 2026-12-24, est aussi sous
 surveillance. Le site realcounterfeitnotes.com n'est plus surveillé, sur
 décision de la coordination.

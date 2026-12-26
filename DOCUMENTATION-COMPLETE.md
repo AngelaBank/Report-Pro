@@ -50,17 +50,76 @@ Les infrastructures partagées (registraire, hébergeur, CDN, processeur de
 paiement vérifié) sont cartographiées en distinguant fait confirmé, indice
 et inconnu. Un même exploitant n'est conclu qu'avec preuve.
 
-## Inventaire des captures
+## Inventaire des captures — banque de preuves, maximum sans plafond
 
-Les captures au dossier sont inventoriées par cible (original non surligné
-+ version surlignée, URL, date, hash SHA-256). Reprendre toujours les mêmes
-captures est une perte de temps : une capture suffisante et de bonne
-qualité est réutilisée telle quelle. Une nouvelle capture n'est produite
-que pour un angle ou une page manquant, ou en meilleure version d'une
-capture insuffisante — qualité vérifiée visuellement (nette, lisible, URL
-et date visibles si possible, passages incriminants surlignés) plutôt que
-refaire la même capture de nombreuses fois. L'inventaire par cible, avec
-hash, permet de savoir ce qui existe déjà avant de capturer.
+Décision du 2026-12-25 : huit preuves par cible, c'est trop peu. Il n'y a
+**aucun plafond** : la banque vise le **maximum de preuves différentes de
+qualité** par cible, tous les angles possibles une fois chacun (accueil,
+produit CAD par coupure, prix/stock, usage réel ATM/magasins/casinos,
+sécurité UV/indétectable, paiement, livraison discrète, contact publié,
+FAQ/conditions, avis, autres produits, renvois inter-sites, contradictions,
+sitemap/robots, RDAP/DNS/en-têtes/redirections, première archive,
+contre-signaux divulgués). Huit angles distincts est un plancher de
+départ, jamais une limite.
+
+Les captures au dossier sont inventoriées par cible dans un index unique :
+une ligne par preuve (ID, URL exacte, angle/allégation, date, agent,
+hash SHA-256, qualité, utilisée par agent+canal+date, état
+récoltée/manquante/en cours), original non surligné + version surlignée.
+L'angle est réservé dans l'index avant capture et le dédoublonnage se fait
+par hash, pour savoir ce qui existe déjà avant de capturer.
+
+Reprendre toujours les mêmes captures est une perte de temps : une capture
+suffisante et de bonne qualité est réutilisée telle quelle. Une nouvelle
+capture n'est produite que pour un angle ou une page manquant, une page
+changée, ou en meilleure version d'une capture insuffisante — qualité
+vérifiée visuellement (nette, lisible, URL et date visibles si possible,
+passages incriminants surlignés) plutôt que refaire la même capture de
+nombreuses fois.
+
+Pièce fraîche par destinataire : chaque collaborateur pioche dans la
+banque une pièce non utilisée pour ce destinataire, dans un ordre
+différent, et envoie avec son propre courriel et un texte reformulé. La
+même pièce peut servir vers un autre destinataire, jamais telle quelle au
+même ; une relance ajoute une capture fraîche ou un angle nouveau, et une
+pièce de plus de 7 jours est rafraîchie avant un nouvel envoi. On arrête
+de collecter quand une nouvelle capture n'ajoute aucune allégation, aucun
+angle et aucune page — pas à un nombre fixe.
+
+Collecter le maximum, envoyer seulement les meilleures : la banque
+accumule toutes les preuves différentes de qualité, mais chaque envoi ne
+joint que la sélection la plus forte et la plus lisible pour ce
+destinataire et ce canal, pas l'ensemble du paquet. Les autres pièces
+restent en banque pour les relances, les escalades et les autres
+destinataires, où elles servent de pièce fraîche.
+
+### Captures complètes pleine page — inventaire d'archive
+
+En plus des captures ciblées, chaque site cible vivant fait l'objet de
+captures complètes pleine page : l'accueil et chaque page distincte utile
+(produits, boutique, paiement, livraison, FAQ/conditions, contact, avis,
+autres produits, renvois) sont capturés en entier, du haut jusqu'au bas
+de la page, en image nette et/ou PDF paginé lisible, avec URL exacte et
+date de capture consignées et original propre conservé. Ces captures
+complètes alimentent un inventaire d'archive consultable, pour pouvoir
+revoir le site tel qu'il était une fois fermé, comparer un éventuel
+retour vivant ou clone, et appuyer relances et escalades sans dépendre
+du site en ligne.
+
+Chaque capture complète est une ligne du même index unique, de type
+« capture-complete-archive » : ID, cible, URL exacte, page, date, agent,
+hash SHA-256, qualité vérifiée visuellement, état
+récoltée/manquante/en cours, rangée dans le dossier de la cible, sous
+« archive/ ». Une série complète datée est conservée par version du
+site ; une nouvelle série n'est produite que si une page a changé ou été
+ajoutée, si le site revient vivant après fermeture, ou en meilleure
+qualité d'une capture illisible — la page est réservée dans l'index
+avant capture et le dédoublonnage se fait par hash, sans refaire les
+mêmes captures. La capture complète est d'abord une pièce d'archive :
+à l'envoi, seules les meilleures pièces lisibles pour le destinataire
+sont jointes, la complète seulement si elle est lisible et utile à ce
+destinataire. Les sites hors périmètre listés au README sont exclus de
+cette collecte comme du reste de la banque.
 
 ## Délais de relance fixes par canal
 
